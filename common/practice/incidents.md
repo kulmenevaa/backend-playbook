@@ -6,9 +6,9 @@
 
 ## 1. После релиза выросла задержка API
 
-CPU приложения свободен, p95 вырос в пять раз, среднее изменилось мало.
+CPU приложения свободен, [p95](../GLOSSARY.md#term-percentile) вырос в пять раз, среднее изменилось мало.
 
-Сравни release, route и время. Проверь traces, количество SQL, DB pool wait, lock wait и внешние вызовы. Возможны N+1, новый неиндексируемый фильтр, длинная транзакция или ограничение пула.
+Сравни release, route и время. Проверь [traces](../GLOSSARY.md#term-trace), количество SQL, DB [pool](../GLOSSARY.md#term-pool) wait, [lock](../GLOSSARY.md#term-lock) wait и внешние вызовы. Возможны N+1, новый неиндексируемый фильтр, длинная [транзакция](../GLOSSARY.md#term-transaction) или ограничение пула.
 
 Для конкретного PostgreSQL-запроса получи план на контролируемых данных:
 
@@ -25,15 +25,15 @@ LIMIT 20;
 
 ## 2. RabbitMQ очередь растёт, consumers живы
 
-Сравни publish rate и ack rate, ready/unacked, длительность обработки, prefetch и доступность БД. Большой unacked может означать медленный обработчик; большой ready при низком потреблении — проблему подписки/производительности. «Поднять workers» может добить перегруженную БД.
+Сравни publish rate и [ack](../GLOSSARY.md#term-ack-nack) rate, ready/unacked, длительность обработки, [prefetch](../GLOSSARY.md#term-prefetch) и доступность БД. Большой unacked может означать медленный обработчик; большой ready при низком потреблении — проблему подписки/производительности. «Поднять [workers](../GLOSSARY.md#term-worker)» может добить перегруженную БД.
 
-Проверь poison message, горячий requeue, возраст старейшего события и балансировку работы. Сохрани id проблемного события без чувствительного payload. Изменяй concurrency по измерениям.
+Проверь [poison message](../GLOSSARY.md#term-poison-message), горячий [requeue](../GLOSSARY.md#term-requeue), возраст старейшего события и балансировку работы. Сохрани id проблемного события без чувствительного [payload](../GLOSSARY.md#term-payload). Изменяй concurrency по измерениям.
 
 ## 3. Деньги списались дважды
 
-Проверь связь client request key, order id, provider payment id и retry attempts. Уточни, было два разных запроса или повтор одного с потерянным ответом. Не повторяй charge вслепую.
+Проверь связь client request key, order id, provider payment id и [retry](../GLOSSARY.md#term-retry) attempts. Уточни, было два разных запроса или повтор одного с потерянным ответом. Не повторяй charge вслепую.
 
-Нужны provider idempotency key, локальная машина состояний, проверка уведомлений и reconciliation. Компенсация/возврат выполняется как отдельная подтверждённая операция по процессу команды.
+Нужны provider [idempotency](../GLOSSARY.md#term-idempotency) key, локальная машина состояний, проверка уведомлений и [reconciliation](../GLOSSARY.md#term-reconciliation). Компенсация/возврат выполняется как отдельная подтверждённая операция по процессу команды.
 
 ## 4. Pod постоянно перезапускается
 
@@ -47,15 +47,15 @@ kubectl get events --sort-by=.metadata.creationTimestamp
 
 ## 5. WebSocket событие «пришло через десять секунд»
 
-Разложи путь: создание записи → outbox → broker → gateway → получение браузером → обновление state → рендер. Correlation id и timestamps связывают этапы; разница часов узлов учитывается отдельно.
+Разложи путь: создание записи → [outbox](../GLOSSARY.md#term-outbox) → [broker](../GLOSSARY.md#term-broker) → [gateway](../GLOSSARY.md#term-proxy) → получение браузером → обновление state → рендер. [Correlation id](../GLOSSARY.md#term-correlation-id) и timestamps связывают этапы; разница часов узлов учитывается отдельно.
 
-Если frame пришёл быстро, ищи проблему в клиентской очереди/рендере. Если задержка до gateway — смотри consumer lag, batching и внешний I/O. Не объясняй всё «медленным WebSocket» без времени на каждом этапе.
+Если frame пришёл быстро, ищи проблему в клиентской очереди/рендере. Если задержка до gateway — смотри [consumer](../GLOSSARY.md#term-consumer) lag, batching и внешний I/O. Не объясняй всё «медленным [WebSocket](../GLOSSARY.md#term-websocket)» без времени на каждом этапе.
 
 ## 6. Elasticsearch показывает старый статус
 
-Сравни primary DB, outbox event version, позицию consumer и документ. Возможны задержка обработки, refresh, неуспешная bulk item или старое событие, записанное позже нового.
+Сравни primary DB, outbox event version, позицию consumer и документ. Возможны задержка обработки, [refresh](../GLOSSARY.md#term-refresh), неуспешная [bulk](../GLOSSARY.md#term-bulk) item или старое событие, записанное позже нового.
 
-У bulk может быть частичный отказ при успешном HTTP-ответе: проверь каждый item. Для защиты от устаревших событий нужна стратегия versioning, а для восстановления — replay/reindex с контролем полноты.
+У bulk может быть частичный отказ при успешном [HTTP](../GLOSSARY.md#term-http)-ответе: проверь каждый item. Для защиты от устаревших событий нужна стратегия versioning, а для восстановления — [replay](../GLOSSARY.md#term-replay)/reindex с контролем полноты.
 
 ## Шаблон postmortem
 

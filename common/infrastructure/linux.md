@@ -2,7 +2,7 @@
 
 [← Главная](../../README.md) · [Все темы](../../TOPICS.md)
 
-**Linux** — ядро операционной системы; дистрибутив добавляет userspace, package manager и сервисы. Backend использует процессы, сеть, файловую систему и ограничения ресурсов этого окружения.
+**Linux** — ядро операционной системы; дистрибутив добавляет userspace, package manager и сервисы. [Backend](../GLOSSARY.md#term-backend) использует процессы, сеть, файловую систему и ограничения ресурсов этого окружения.
 
 ## Load average и загрузка CPU
 
@@ -10,7 +10,7 @@ Load average в Linux отражает сглаженное число runnable 
 
 ## Доступная память и cgroup limits
 
-Не обязательно: память используется page cache. Смотри available, swap activity, major faults, RSS процесса и ограничения cgroup. Контейнер может получить OOM при наличии свободной памяти на host из-за собственного лимита.
+Не обязательно: память используется page [cache](../GLOSSARY.md#term-cache). Смотри available, swap activity, major faults, [RSS](../GLOSSARY.md#term-rss) процесса и ограничения [cgroup](../GLOSSARY.md#term-cgroup). [Контейнер](../GLOSSARY.md#term-container) может получить OOM при наличии свободной памяти на host из-за собственного лимита.
 
 ## SIGTERM и SIGKILL
 
@@ -18,7 +18,7 @@ SIGTERM позволяет приложению завершиться штат�
 
 ## Диски, inode и открытые файлы
 
-Процесс может удерживать открытый удалённый файл; место освободится после закрытия descriptor. Другие причины — заполнение другого mount, reserved space или нехватка inode. Сравни df, du, mount и lsof.
+Процесс может удерживать открытый удалённый файл; место освободится после закрытия [descriptor](../GLOSSARY.md#term-descriptor). Другие причины — заполнение другого mount, reserved space или нехватка inode. Сравни df, du, mount и lsof.
 
 ## File descriptors и лимиты процесса
 
@@ -56,9 +56,9 @@ journalctl -u backend.service --since "15 minutes ago" --no-pager
 
 | Наблюдение | Следующая проверка |
 |---|---|
-| CPU занят | Hot path, профилирование, throttling контейнера |
-| CPU свободен, запросы ждут | БД, сеть, pool, locks |
-| Рост RSS | Heap/утечка, число goroutine/jobs, buffers |
+| CPU занят | Hot path, [профилирование](../GLOSSARY.md#term-profiling), [throttling](../GLOSSARY.md#term-throttling) контейнера |
+| CPU свободен, запросы ждут | БД, сеть, [pool](../GLOSSARY.md#term-pool), [locks](../GLOSSARY.md#term-lock) |
+| Рост RSS | Heap/утечка, число [goroutine](../GLOSSARY.md#term-goroutine)/jobs, buffers |
 | Диск заполнен | df/du, inode, deleted open files |
 | Много соединений | Pool, keep-alive, утечки, upstream limits |
 

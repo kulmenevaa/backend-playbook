@@ -14,13 +14,13 @@ $queue->publish(['order_id' => $order->id]);
 - Нет валидации, проверки существования и доступа к заказу.
 - Не определены валюта и единица суммы.
 - Повтор запроса может повторно списать деньги.
-- Timeout charge даёт неопределённый результат.
+- [Timeout](../common/GLOSSARY.md#term-timeout) charge даёт неопределённый результат.
 - Гонка двух запросов не защищена.
 - Падение между UPDATE и publish теряет событие.
 - Не определён контракт/идентификатор события.
 - Нет стратегии сверки с провайдером и наблюдаемости.
 
-Исправление начинается с протокола оплаты и инвариантов. Затем появляются локальная машина состояний, provider idempotency key, outbox, проверка уведомлений и reconciliation. Простое оборачивание всего кода в SQL-транзакцию не отменяет внешний charge.
+Исправление начинается с протокола оплаты и [инвариантов](../common/GLOSSARY.md#term-invariant). Затем появляются локальная машина состояний, provider [idempotency](../common/GLOSSARY.md#term-idempotency) key, [outbox](../common/GLOSSARY.md#term-outbox), проверка уведомлений и [reconciliation](../common/GLOSSARY.md#term-reconciliation). Простое оборачивание всего кода в SQL-[транзакцию](../common/GLOSSARY.md#term-transaction) не отменяет внешний charge.
 
 ## Границы денежной модели
 

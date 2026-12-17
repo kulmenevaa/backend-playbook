@@ -117,3 +117,12 @@
 | [PHP cloning](https://www.php.net/manual/en/language.oop5.cloning.php) | Shallow copy и __clone |
 
 Примеры копирования проверяются по наблюдаемому поведению PHP. Числа refcount, точные расходы allocator и момент физического выделения не считаются переносимым API.
+
+## Терминология
+
+| Источник | Для чего |
+|---|---|
+| [Apache Lucene](https://lucene.apache.org/core/) | Поисковая библиотека и её роль |
+| [Elasticsearch text analysis](https://www.elastic.co/docs/manage-data/data-store/text-analysis) | Токенизация и нормализация |
+| [PostgreSQL operator classes](https://www.postgresql.org/docs/16/indexes-opclass.html) | Связь операторов и индексных механизмов |
+| [PostgreSQL collation](https://www.postgresql.org/docs/16/collation.html) | Правила сравнения и сортировки строк |

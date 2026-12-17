@@ -6,7 +6,7 @@
 
 ## Код: выборка в границе владельца
 
-Фрагмент repository существующего Laravel-приложения:
+Фрагмент [repository](../common/GLOSSARY.md#term-repository) существующего Laravel-приложения:
 
 ~~~php
 <?php declare(strict_types=1);
@@ -25,7 +25,7 @@ final class OrderRepository
 }
 ~~~
 
-`ownerId` передаётся из проверенного серверного principal. Маршрут также защищён middleware аутентификации. Для административного доступа нужен отдельный разрешённый сценарий; нельзя принимать произвольный ownerId из тела.
+`ownerId` передаётся из проверенного серверного [principal](../common/GLOSSARY.md#term-principal). Маршрут также защищён [middleware](../common/GLOSSARY.md#term-middleware) аутентификации. Для административного доступа нужен отдельный разрешённый сценарий; нельзя принимать произвольный ownerId из тела.
 
 ## Код: allowlist сортировки
 

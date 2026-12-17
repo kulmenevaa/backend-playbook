@@ -6,30 +6,30 @@
 
 | Статья | Содержание |
 |---|---|
-| [Основы Go](fundamentals.md) | Определение языка, packages/modules, типы, функции, pointers, defer и ошибки |
-| [Массивы и slice](arrays-slices.md) | Отличия, len/cap, make, подсрезы, append, copy и shared storage |
-| [ООП в Go](oop.md) | Инкапсуляция на уровне package, полиморфизм, композиция и embedding |
-| [Интерфейсы](interfaces.md) | Неявная реализация, method sets, assertions и typed nil |
-| [Generics](generics.md) | Type parameters, constraints, comparable, ~ и generic types |
-| [Runtime](runtime.md) | G/M/P, scheduler, stack/heap, GC, escape analysis и pprof |
+| [Основы Go](fundamentals.md) | Определение языка, пакеты и модули, типы, функции, указатели, defer и ошибки |
+| [Массивы и срезы](arrays-slices.md) | Отличия, len/cap, make, подсрезы, append, copy и общие элементы |
+| [ООП в Go](oop.md) | Инкапсуляция на уровне пакета, полиморфизм, композиция и embedding |
+| [Интерфейсы](interfaces.md) | Неявная реализация, наборы методов, проверки типа и nil внутри интерфейса |
+| [Дженерики](generics.md) | Параметры и ограничения типов, comparable и ~ |
+| [Выполнение и память](runtime.md) | G/M/P, планировщик, стек и куча, сборка мусора и pprof |
 
 ## Конкурентность
 
 | Статья | Содержание |
 |---|---|
-| [Goroutine](goroutines.md) | Отличие от thread, WaitGroup, shared state, cancellation и leaks |
-| [Channels, select, sync.Map](concurrency.md) | Буферы, close, nil channels, mutex/RWMutex и конкурентная map |
-| [Worker pool](basics.md) | Ограниченное исполнение, context и запись по индексам |
-| [Highload middleware](highload.md) | Semaphore, admission control и область лимита |
+| [Горутины](goroutines.md) | Отличие от потока ОС, WaitGroup, общие данные, отмена и утечки |
+| [Каналы, select, sync.Map](concurrency.md) | Буферы, close, nil-каналы, mutex/RWMutex и словарь для одновременного доступа |
+| [Группа обработчиков](basics.md) | Ограниченное исполнение, context и запись по индексам |
+| [Ограничение нагрузки](highload.md) | Семафор, приём запросов и область действия лимита |
 
 ## Данные и транспорт
 
 | Статья | Содержание |
 |---|---|
-| [SQL и pool](database.md) | database/sql, Rows, NULL, параметры и транзакция |
-| [Идемпотентный consumer](idempotency.md) | Marker и бизнес-эффект в одной транзакции |
-| [HTTP](http.md) | Context deadline и response body |
-| [gRPC](grpc.md) | Генерация protobuf, server/client и RPC deadline |
+| [SQL и пул соединений](database.md) | database/sql, Rows, NULL, параметры и транзакция |
+| [Идемпотентный получатель](idempotency.md) | Маркер обработки и изменение данных в одной транзакции |
+| [HTTP](http.md) | Срок выполнения запроса и тело ответа |
+| [gRPC](grpc.md) | Генерация protobuf, сервер и клиент, срок выполнения вызова |
 | [RabbitMQ](rabbitmq.md) | Ручной ACK |
 | [Kafka](kafka.md) | Fetch и commit offset |
 

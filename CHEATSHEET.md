@@ -10,7 +10,7 @@
 |---|---|
 | PHP readonly | Не даёт глубокой неизменяемости вложенных объектов |
 | Laravel N+1 | Загружаем нужные отношения на коллекции; количество — через withCount |
-| afterCommit | Убирает dispatch до commit, но оставляет окно потери до publish |
+| afterCommit | Убирает dispatch до [commit](common/GLOSSARY.md#term-commit), но оставляет окно потери до publish |
 
 ## Go
 
@@ -23,49 +23,49 @@
 
 | Тема | Формулировка |
 |---|---|
-| SQL transaction | Не заменяет бизнес-инвариант и корректную изоляцию |
-| PostgreSQL | READ COMMITTED по умолчанию; stable snapshot не равен serializable |
-| MySQL InnoDB | REPEATABLE READ по умолчанию; locking read отличается от plain SELECT |
-| Индекс | Стоит записи/места; применимость и эффект проверяем планом |
-| Elasticsearch | Near real-time; bulk HTTP success не означает успех всех items |
-| Rabbit confirm | Ответственность брокера за publish, не выполнение consumer |
-| Rabbit ack | После успешной обработки; сбой до ack допускает повтор |
-| Kafka offset | Позиция группы, не доказательство бизнес-эффекта |
+| SQL [transaction](common/GLOSSARY.md#term-transaction) | Не заменяет бизнес-[инвариант](common/GLOSSARY.md#term-invariant) и корректную изоляцию |
+| PostgreSQL | [READ COMMITTED](common/GLOSSARY.md#term-read-committed) по умолчанию; stable [snapshot](common/GLOSSARY.md#term-snapshot) не равен [serializable](common/GLOSSARY.md#term-serializable) |
+| MySQL InnoDB | [REPEATABLE READ](common/GLOSSARY.md#term-repeatable-read) по умолчанию; locking read отличается от plain SELECT |
+| [Индекс](common/GLOSSARY.md#term-index) | Стоит записи/места; применимость и эффект проверяем планом |
+| Elasticsearch | [Near real-time](common/GLOSSARY.md#term-near-real-time); [bulk](common/GLOSSARY.md#term-bulk) [HTTP](common/GLOSSARY.md#term-http) success не означает успех всех items |
+| Rabbit confirm | Ответственность [брокера](common/GLOSSARY.md#term-broker) за publish, не выполнение [consumer](common/GLOSSARY.md#term-consumer) |
+| Rabbit [ack](common/GLOSSARY.md#term-ack-nack) | После успешной обработки; сбой до ack допускает повтор |
+| Kafka [offset](common/GLOSSARY.md#term-offset) | Позиция группы, не доказательство бизнес-эффекта |
 | Exactly-once | Всегда называем границу системы и включённые side effects |
-| Outbox | Локальная атомарность записи и намерения отправить |
-| Inbox | Дедупликация consumer; маркер и эффект в одной транзакции |
-| Saga | Локальные шаги и бизнес-компенсации |
-| HTTP timeout | Результат операции может быть неизвестен |
-| WebSocket | Нужны history/cursor/dedup/reconnect на прикладном уровне |
+| [Outbox](common/GLOSSARY.md#term-outbox) | Локальная атомарность записи и намерения отправить |
+| [Inbox](common/GLOSSARY.md#term-inbox) | Дедупликация consumer; маркер и эффект в одной транзакции |
+| [Saga](common/GLOSSARY.md#term-saga) | Локальные шаги и бизнес-компенсации |
+| HTTP [timeout](common/GLOSSARY.md#term-timeout) | Результат операции может быть неизвестен |
+| [WebSocket](common/GLOSSARY.md#term-websocket) | Нужны history/cursor/dedup/reconnect на прикладном уровне |
 | Linux load | Не процент CPU |
-| Docker | Namespaces/cgroups, общий kernel host |
+| Docker | [Namespaces](common/GLOSSARY.md#term-namespace)/cgroups, общий kernel host |
 | Kubernetes readiness | Готовность к трафику; не перезапуск |
 | Kubernetes liveness | Повторный провал инициирует restart |
 | Git revert | Новый отменяющий commit |
-| GitLab cache | Ускорение; artifacts — результат job |
-| Grafana p95 | Сначала агрегируем histogram buckets, затем quantile |
+| GitLab [cache](common/GLOSSARY.md#term-cache) | Ускорение; artifacts — результат [job](common/GLOSSARY.md#term-job) |
+| Grafana [p95](common/GLOSSARY.md#term-percentile) | Сначала агрегируем [histogram](common/GLOSSARY.md#term-histogram) buckets, затем quantile |
 | Sentry | Версия SDK, release, контекст, один путь reporting |
 | SOLID | Причины изменений и контракты, без механического множества слоёв |
 
 ## Граница конкурентного изменения
 
-Защищаемый инвариант выражается constraints и атомарной операцией либо подходящей изоляцией. Ноль изменённых строк обрабатывается как конфликт/отказ. Повтор бизнес-запроса имеет стабильный ключ, а внешний эффект — отдельный протокол.
+Защищаемый инвариант выражается [constraints](common/GLOSSARY.md#term-constraint) и атомарной операцией либо подходящей изоляцией. Ноль изменённых строк обрабатывается как конфликт/отказ. Повтор бизнес-запроса имеет стабильный ключ, а внешний эффект — отдельный протокол.
 
-Rollback действует в пределах транзакции. Неопределённый результат восстанавливается по сохранённому состоянию и идентификаторам. Проверки включают реальные конкурентные соединения и точки сбоя.
+[Rollback](common/GLOSSARY.md#term-rollback) действует в пределах транзакции. Неопределённый результат восстанавливается по сохранённому состоянию и идентификаторам. Проверки включают реальные конкурентные соединения и точки сбоя.
 
 ## Расширенные темы
 
 | Понятие | Смысл |
 |---|---|
-| len / cap | Доступные элементы / ёмкость backing array от начала slice |
-| Generics | Параметры типов с compile-time constraints |
+| `len` / [cap](common/GLOSSARY.md#term-slice-capacity) | Текущая длина / ёмкость среза в пределах доступного участка [массива](common/GLOSSARY.md#term-backing-array) |
+| [Generics](common/GLOSSARY.md#term-generics) | Параметры типов с ограничениями, которые проверяет компилятор |
 | sync.Map | Специализированная конкурентная map, не транзакция над несколькими ключами |
-| ACID | Atomicity, Consistency, Isolation, Durability |
-| MVCC | Управление видимостью версий через snapshot |
+| [ACID](common/GLOSSARY.md#term-acid) | Atomicity, Consistency, Isolation, Durability |
+| [MVCC](common/GLOSSARY.md#term-mvcc) | Управление видимостью версий через snapshot |
 | VACUUM | Обслуживание версий/visibility/freeze; не всегда уменьшение файла |
-| Deadlock | Цикл ожидания ресурсов |
+| [Deadlock](common/GLOSSARY.md#term-deadlock) | Цикл ожидания ресурсов |
 | CAP | Ограничение сочетания consistency/availability при partition |
-| DDD | Модель бизнеса и bounded contexts |
+| [DDD](common/GLOSSARY.md#term-ddd) | Модель бизнеса и [bounded contexts](common/GLOSSARY.md#term-bounded-context) |
 | Clean Architecture | Зависимости исходного кода направлены к внутренним правилам |
 | KISS / DRY / YAGNI | Простота / один источник знания / отсутствие преждевременной функциональности |
 | Вертикальное масштабирование | Больше ресурсов одному узлу |
@@ -90,6 +90,6 @@ kubectl get events --sort-by=.metadata.creationTimestamp
 
 ## Структура System Design
 
-**Требования → оценки → API/данные → схема → инварианты → сбои → наблюдаемость → выпуск → компромиссы.**
+**Требования → оценки → [API](common/GLOSSARY.md#term-api)/данные → схема → инварианты → сбои → наблюдаемость → выпуск → компромиссы.**
 
 Неизвестные свойства фиксируются как гипотезы с способом проверки; гарантия не выводится из названия технологии.

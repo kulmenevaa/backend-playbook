@@ -2,7 +2,7 @@
 
 [← Главная](../../README.md) · [Все темы](../../TOPICS.md)
 
-**CI — Continuous Integration** автоматизирует интеграционные проверки изменений. **CD** может означать Continuous Delivery или Continuous Deployment: готовность к выпуску либо автоматический выпуск по процессу команды. GitLab CI/CD описывает этот процесс через jobs и runners.
+**CI — Continuous Integration** автоматизирует интеграционные проверки изменений. **CD** может означать Continuous [Delivery](../GLOSSARY.md#term-delivery) или Continuous Deployment: готовность к выпуску либо автоматический выпуск по процессу команды. GitLab [CI/CD](../GLOSSARY.md#term-ci-cd) описывает этот процесс через [jobs](../GLOSSARY.md#term-job) и runners.
 
 ## Stage, job, runner и needs
 
@@ -10,7 +10,7 @@ Job — набор команд; runner исполняет его через в�
 
 ## Cache и artifacts
 
-Cache ускоряет повторное получение зависимостей и может отсутствовать/устареть. Artifacts передают результат конкретной job и хранят отчёты/бинарники. Правильность сборки не должна зависеть от наличия cache. [Caching](https://docs.gitlab.com/ci/caching/).
+[Cache](../GLOSSARY.md#term-cache) ускоряет повторное получение зависимостей и может отсутствовать/устареть. Artifacts передают результат конкретной job и хранят отчёты/бинарники. Правильность сборки не должна зависеть от наличия cache. [Caching](https://docs.gitlab.com/ci/caching/).
 
 ## Повторяемая сборка и выпуск
 
@@ -18,11 +18,11 @@ Cache ускоряет повторное получение зависимос�
 
 ## Миграции и expand/contract
 
-Expand/contract: сначала совместимое добавление схемы, затем код с поддержкой перехода, backfill, переключение чтения и только позже удаление старого. Во время rollout работают старые и новые API/workers. Rollback образа не возвращает автоматически данные и схему.
+[Expand/contract](../GLOSSARY.md#term-expand-contract): сначала совместимое добавление схемы, затем код с поддержкой перехода, [backfill](../GLOSSARY.md#term-backfill), переключение чтения и только позже удаление старого. Во время [rollout](../GLOSSARY.md#term-rollout) работают старые и новые [API](../GLOSSARY.md#term-api)/workers. [Rollback](../GLOSSARY.md#term-rollback) образа не возвращает автоматически данные и схему.
 
 ## Сериализация deployment
 
-Два pipeline могут конкурировать за одно окружение. Resource group ограничивает одновременный запуск соответствующих jobs. Дополнительно нужны правила устаревших deploy, protected environments и проверка готовности. Один lock не делает весь процесс корректным.
+Два pipeline могут конкурировать за одно окружение. Resource group ограничивает одновременный запуск соответствующих jobs. Дополнительно нужны правила устаревших deploy, protected environments и проверка готовности. Один [lock](../GLOSSARY.md#term-lock) не делает весь процесс корректным.
 
 ## Пример кода
 
@@ -34,6 +34,6 @@ Expand/contract: сначала совместимое добавление сх
 
 ## Выпуск Laravel-приложения
 
-Типичная цепочка: Composer install из lock, стиль и тесты на целевой БД, build image, совместимая миграция, rollout и smoke test. Queue workers перезапускаются управляемо после выпуска и завершают текущие jobs в пределах timeout. Старые и новые процессы используют совместимые схемы и payload.
+Типичная цепочка: Composer install из lock, стиль и тесты на целевой БД, build image, совместимая миграция, rollout и [smoke test](../GLOSSARY.md#term-smoke-test). Queue [workers](../GLOSSARY.md#term-worker) перезапускаются управляемо после выпуска и завершают текущие jobs в пределах [timeout](../GLOSSARY.md#term-timeout). Старые и новые процессы используют совместимые схемы и [payload](../GLOSSARY.md#term-payload).
 
 **Типичная ошибка:** кешировать весь workspace и считать, что cache — гарантированный результат предыдущей job.

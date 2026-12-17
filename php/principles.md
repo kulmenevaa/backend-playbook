@@ -2,7 +2,7 @@
 
 [← PHP](README.md) · [Принципы](../common/architecture/principles.md)
 
-Одно небольшое правило можно выразить явным value object вместо универсальной системы validators и plugins.
+Одно небольшое правило можно выразить явным [value object](../common/GLOSSARY.md#term-value-object) вместо универсальной системы validators и plugins.
 
 ## Единое правило email
 
@@ -32,7 +32,7 @@ final readonly class EmailAddress
 
 ## Применение принципов
 
-**DRY:** правило нормализации и допустимости находится в одном типе и используется API/import.
+**DRY:** правило нормализации и допустимости находится в одном типе и используется [API](../common/GLOSSARY.md#term-api)/import.
 
 **KISS:** понятное правило не требует иерархии универсальных email strategies.
 

@@ -2,13 +2,13 @@
 
 [← Все темы](../../TOPICS.md) · [MVCC](mvcc.md)
 
-VACUUM обслуживает версии строк и служебную информацию PostgreSQL. Его необходимость связана с MVCC, а не только с физическим удалением строк.
+VACUUM обслуживает версии строк и служебную информацию PostgreSQL. Его необходимость связана с [MVCC](../GLOSSARY.md#term-mvcc), а не только с физическим удалением строк.
 
 ## Основные задачи
 
-VACUUM освобождает для повторного использования место от версий, которые уже не нужны snapshots, обслуживает visibility map и помогает предотвращать проблемы transaction ID wraparound.
+VACUUM освобождает для повторного использования место от версий, которые уже не нужны [snapshots](../GLOSSARY.md#term-snapshot), обслуживает [visibility map](../GLOSSARY.md#term-visibility-map) и помогает предотвращать проблемы [transaction](../GLOSSARY.md#term-transaction) ID [wraparound](../GLOSSARY.md#term-wraparound).
 
-ANALYZE собирает статистику planner. VACUUM ANALYZE объединяет два вида обслуживания. [Routine vacuuming](https://www.postgresql.org/docs/16/routine-vacuuming.html).
+ANALYZE собирает статистику [planner](../GLOSSARY.md#term-planner). VACUUM ANALYZE объединяет два вида обслуживания. [Routine vacuuming](https://www.postgresql.org/docs/16/routine-vacuuming.html).
 
 ## VACUUM и VACUUM FULL
 
@@ -51,12 +51,12 @@ ORDER BY n_dead_tup DESC;
 
 ## Freeze и wraparound
 
-Transaction IDs имеют ограниченное пространство. Freeze позволяет корректно трактовать достаточно старые версии, когда идентификаторы переиспользуются.
+Transaction IDs имеют ограниченное пространство. [Freeze](../GLOSSARY.md#term-freeze) позволяет корректно трактовать достаточно старые версии, когда идентификаторы переиспользуются.
 
 Отключение autovacuum без понимания этого механизма может привести к серьёзным ограничениям работы БД.
 
 ## Связь с производительностью
 
-Раздувание увеличивает чтения; устаревшая статистика ухудшает выбор плана; visibility map влияет на index-only scans.
+[Раздувание](../GLOSSARY.md#term-bloat) увеличивает чтения; устаревшая статистика ухудшает выбор плана; visibility map влияет на index-only scans.
 
 Поэтому оптимизация требует совместного анализа запроса, [индексов](indexes.md), [плана](query-plans.md) и обслуживания.

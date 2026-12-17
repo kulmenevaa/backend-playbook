@@ -6,7 +6,7 @@
 
 ## Код: цена доставки через контракт
 
-Фрагменты существующего PHP-приложения. Каждый блок — отдельный PSR-4 файл; автозагрузка `App\` должна быть настроена.
+Фрагменты существующего PHP-приложения. Каждый блок — отдельный [PSR-4](../common/GLOSSARY.md#term-psr4) файл; автозагрузка `App\` должна быть настроена.
 
 `app/Contracts/ShippingRate.php`:
 
@@ -62,7 +62,7 @@ final readonly class DeliveryPrice
 }
 ~~~
 
-Контракт: положительный вес в граммах, результат — неотрицательная сумма в копейках. Все реализации должны соблюдать эти условия. Биндинг находится в composition root, например provider Laravel. Для подключения тарифа провайдера не нужно менять DeliveryPrice.
+Контракт: положительный вес в граммах, результат — неотрицательная сумма в копейках. Все реализации должны соблюдать эти условия. Биндинг находится в [composition root](../common/GLOSSARY.md#term-composition-root), например provider Laravel. Для подключения тарифа провайдера не нужно менять DeliveryPrice.
 
 ## Контракт тарифа
 
@@ -72,7 +72,7 @@ final readonly class DeliveryPrice
 
 ## S — Single Responsibility Principle
 
-ShippingRate описывает правило тарифа. DeliveryPrice использует его, а HTTP adapter провайдера отдельно отвечает за сетевой формат. Изменение протокола провайдера не должно переписывать правило расчёта.
+ShippingRate описывает правило тарифа. DeliveryPrice использует его, а [HTTP](../common/GLOSSARY.md#term-http) [adapter](../common/GLOSSARY.md#term-adapter) провайдера отдельно отвечает за сетевой формат. Изменение протокола провайдера не должно переписывать правило расчёта.
 
 ## O — Open/Closed Principle
 
@@ -88,4 +88,4 @@ WeightBasedRate может реализовать ShippingRate, не меняя 
 
 ## D — Dependency Inversion Principle
 
-DeliveryPrice знает ShippingRate, а concrete adapter реализует эту потребность. Framework provider выбирает реализацию. Constructor injection передаёт объект, а DIP определяет, от чьего контракта зависит правило.
+DeliveryPrice знает ShippingRate, а concrete adapter реализует эту потребность. [Framework](../common/GLOSSARY.md#term-framework) provider выбирает реализацию. Constructor injection передаёт объект, а DIP определяет, от чьего контракта зависит правило.

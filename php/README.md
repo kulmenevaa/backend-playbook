@@ -6,14 +6,14 @@
 
 | Статья | Содержание |
 |---|---|
-| [PHP: основы](fundamentals.md) | Определение языка, типы, переменные, функции, arrays, closures и Composer |
+| [PHP: основы](fundamentals.md) | Определение языка, типы, переменные, функции, массивы, замыкания и Composer |
 | [ООП в PHP](oop.md) | Инкапсуляция, полиморфизм, наследование и композиция |
-| [Классы и интерфейсы](interfaces.md) | Объекты, видимость, interface, enum и variance |
+| [Интерфейсы и модификаторы](interfaces.md) | Контракты, final, readonly, enum и совместимость типов |
 | [Абстрактные классы](abstract-classes.md) | Отличия от concrete class/interface, обязательные шаги и Template Method |
 | [Traits](traits.md) | Переиспользование, abstract requirements, конфликты, insteadof и as |
 | [Copy-on-write](copy-on-write.md) | Копирование массивов/строк, references, объекты, clone и foreach |
 | [Выполнение и память](runtime.md) | Opcodes, OPcache, FPM, CLI, workers и lifecycle |
-| [Типизация и значения](basics.md) | Strict types, readonly, генераторы и Money |
+| [Деньги и значения](basics.md) | Неизменяемая сумма, валюта и проверка переполнения |
 
 ## Laravel
 

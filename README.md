@@ -6,6 +6,8 @@
 
 **[Полное оглавление](TOPICS.md)** · **[Словарь терминов](common/GLOSSARY.md)** · [Шпаргалка](CHEATSHEET.md)
 
+Специальные термины в статьях кликабельны: например, [Lucene](common/GLOSSARY.md#term-lucene) ведёт к определению в словаре.
+
 ## PHP и Go
 
 | Направление | Содержание |
@@ -71,7 +73,7 @@
 
 ## Для GitHub
 
-**Название:** `senior-backend-playbook`
+**Название:** `backend-playbook`
 
 **Description:**
 

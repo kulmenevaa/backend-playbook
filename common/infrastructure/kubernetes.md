@@ -2,23 +2,23 @@
 
 [← Главная](../../README.md) · [Все темы](../../TOPICS.md)
 
-**Kubernetes** — система управления контейнерными workload. Controllers согласуют фактическое состояние с описанным желаемым: число replicas, обновление, сеть и другие ресурсы. Наличие Kubernetes не обеспечивает корректность приложения и БД автоматически.
+**Kubernetes** — система управления контейнерными workload. Controllers согласуют фактическое состояние с описанным желаемым: число [replicas](../GLOSSARY.md#term-replica), обновление, сеть и другие ресурсы. Наличие Kubernetes не обеспечивает корректность приложения и БД автоматически.
 
 ## Pod, Deployment, Service и Ingress
 
-Pod — единица запуска контейнеров с общей сетью и частью ресурсов. Deployment управляет репликами и обновлением stateless workload. Service даёт стабильную точку доступа к выбранным Pods. Ingress описывает HTTP-маршрутизацию и требует controller; сам объект не создаёт рабочий proxy автоматически.
+[Pod](../GLOSSARY.md#term-pod) — единица запуска контейнеров с общей сетью и частью ресурсов. Deployment управляет репликами и обновлением stateless workload. Service даёт стабильную точку доступа к выбранным Pods. Ingress описывает [HTTP](../GLOSSARY.md#term-http)-маршрутизацию и требует controller; сам объект не создаёт рабочий [proxy](../GLOSSARY.md#term-proxy) автоматически.
 
 ## Readiness, liveness и startup probes
 
-Readiness управляет готовностью принимать трафик через Service. Liveness при повторном провале инициирует restart контейнера. Startup даёт приложению запуститься до включения остальных probes. Не связывай liveness с временной недоступностью общей БД: можно получить массовые рестарты. [Probes](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
+Readiness управляет готовностью принимать трафик через Service. Liveness при повторном провале инициирует restart [контейнера](../GLOSSARY.md#term-container). Startup даёт приложению запуститься до включения остальных probes. Не связывай liveness с временной недоступностью общей БД: можно получить массовые рестарты. [Probes](https://kubernetes.io/docs/concepts/workloads/pods/probes/).
 
 ## Requests, limits и HPA
 
-Requests участвуют в планировании и распределении ресурсов. CPU limit может приводить к throttling, memory limit — к OOM kill при исчерпании. Правила зависят от runtime/cgroups. HPA по CPU utilization требует подходящих requests и не решает автоматически ограничение БД.
+Requests участвуют в планировании и распределении ресурсов. CPU limit может приводить к [throttling](../GLOSSARY.md#term-throttling), memory limit — к OOM kill при исчерпании. Правила зависят от [runtime](../GLOSSARY.md#term-runtime)/cgroups. HPA по CPU utilization требует подходящих requests и не решает автоматически ограничение БД.
 
 ## Завершение Pod
 
-Начинается termination, endpoint перестаёт считаться готовым для обычного трафика, выполняется preStop при наличии и отправляется сигнал завершения. Изменения сети распространяются не мгновенно. Приложение должно drain текущие операции в общий grace period; preStop тратит этот же бюджет. [Pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/).
+Начинается termination, [endpoint](../GLOSSARY.md#term-endpoint) перестаёт считаться готовым для обычного трафика, выполняется preStop при наличии и отправляется сигнал завершения. Изменения сети распространяются не мгновенно. Приложение должно drain текущие операции в общий grace period; preStop тратит этот же бюджет. [Pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/).
 
 ## Secrets и доступ к конфигурации
 
@@ -99,7 +99,7 @@ spec:
       targetPort: http
 ~~~
 
-Это основа для учебного namespace. Параметры ресурсов выбираются по замерам. В production отдельно нужны размещение по зонам/узлам, сетевые политики и другие требования проекта.
+Это основа для учебного [namespace](../GLOSSARY.md#term-namespace). Параметры ресурсов выбираются по замерам. В production отдельно нужны размещение по зонам/узлам, сетевые политики и другие требования проекта.
 
 ## Диагностика
 
@@ -115,6 +115,6 @@ kubectl rollout status deployment/backend-api
 
 ## Состояния отказа
 
-Pending часто связан с планированием и ресурсами; ImagePullBackOff — с получением образа; CrashLoopBackOff — с повторным завершением процесса. OOMKilled требует проверки memory limit и поведения приложения. Running/NotReady означает, что контейнер запущен, но готовность к трафику не подтверждена. Rollback образа не отменяет миграцию БД.
+Pending часто связан с планированием и ресурсами; ImagePullBackOff — с получением образа; CrashLoopBackOff — с повторным завершением процесса. OOMKilled требует проверки memory limit и поведения приложения. Running/NotReady означает, что контейнер запущен, но готовность к трафику не подтверждена. [Rollback](../GLOSSARY.md#term-rollback) образа не отменяет миграцию БД.
 
 **Типичная ошибка:** говорить, что Running означает готовность приложения обслуживать запросы.

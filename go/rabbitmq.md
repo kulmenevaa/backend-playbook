@@ -2,11 +2,11 @@
 
 [← Go](README.md) · [Главная](../README.md)
 
-Маршрутизация, подтверждения и идемпотентность: [общий раздел RabbitMQ](../common/messaging/rabbitmq.md).
+Маршрутизация, подтверждения и [идемпотентность](../common/GLOSSARY.md#term-idempotency): [общий раздел RabbitMQ](../common/messaging/rabbitmq.md).
 
 ## Код: ручной ack в Go
 
-Фрагмент пакета приложения с зависимостью `github.com/rabbitmq/amqp091-go`. Соединение, quorum queue `orders` и DLX/DLQ заранее настроены. `handle` выполняет идемпотентную транзакцию.
+Фрагмент пакета приложения с зависимостью `github.com/rabbitmq/amqp091-go`. Соединение, [quorum queue](../common/GLOSSARY.md#term-quorum-queue) `orders` и [DLX](../common/GLOSSARY.md#term-dlx)/DLQ заранее настроены. `handle` выполняет идемпотентную [транзакцию](../common/GLOSSARY.md#term-transaction).
 
 ~~~go
 package consumer
@@ -51,8 +51,8 @@ func Consume(
 }
 ~~~
 
-Пример отправляет все ошибки в заранее настроенную DLQ; временный retry требует отдельной политики. Без DLX `Reject(false)` может удалить сообщение. Автовосстановление соединения и повторная подписка здесь не показаны. При shutdown неуспешная обработка отменённым context тоже попадёт в эту ветку; в реальном worker политику остановки задают отдельно.
+Пример отправляет все ошибки в заранее настроенную [DLQ](../common/GLOSSARY.md#term-dlq); временный [retry](../common/GLOSSARY.md#term-retry) требует отдельной политики. Без DLX `Reject(false)` может удалить сообщение. Автовосстановление соединения и повторная подписка здесь не показаны. При shutdown неуспешная обработка отменённым context тоже попадёт в эту ветку; в реальном [worker](../common/GLOSSARY.md#term-worker) политику остановки задают отдельно.
 
-Ack отправляется в том же channel, которому принадлежит delivery tag. Не подтверждай несколько сообщений через multiple, если предыдущие ещё не обработаны.
+[Ack](../common/GLOSSARY.md#term-ack-nack) отправляется в том же [channel](../common/GLOSSARY.md#term-channel), которому принадлежит [delivery](../common/GLOSSARY.md#term-delivery) tag. Не подтверждай несколько сообщений через multiple, если предыдущие ещё не обработаны.
 
-Базовый API клиента: [RabbitMQ Go tutorial](https://www.rabbitmq.com/tutorials/tutorial-two-go).
+Базовый [API](../common/GLOSSARY.md#term-api) клиента: [RabbitMQ Go tutorial](https://www.rabbitmq.com/tutorials/tutorial-two-go).

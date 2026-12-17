@@ -2,19 +2,19 @@
 
 [← Go](README.md) · [SQL](../common/data/sql.md)
 
-**database/sql** — стандартный интерфейс к SQL-БД. Конкретный driver регистрирует поддержку СУБД. Объект sql.DB управляет пулом, а не одной постоянной SQL-сессией.
+**database/sql** — стандартный интерфейс к SQL-БД. Конкретный driver регистрирует поддержку [СУБД](../common/GLOSSARY.md#term-dbms). Объект sql.DB управляет пулом, а не одной постоянной SQL-сессией.
 
 ## Open и Ping
 
 Sql.Open создаёт handle по driver/DSN и не обязательно сразу устанавливает соединение. PingContext проверяет обращение в заданном context.
 
-Приложение обычно переиспользует один настроенный DB на нужную конфигурацию, а не вызывает Open на каждый HTTP-запрос.
+Приложение обычно переиспользует один настроенный DB на нужную конфигурацию, а не вызывает Open на каждый [HTTP](../common/GLOSSARY.md#term-http)-запрос.
 
 ## Pool
 
-MaxOpenConns ограничивает открытые соединения; MaxIdleConns — простаивающие. ConnMaxLifetime/IdleTime задают lifecycle.
+MaxOpenConns ограничивает открытые соединения; MaxIdleConns — простаивающие. ConnMaxLifetime/IdleTime задают [lifecycle](../common/GLOSSARY.md#term-lifecycle).
 
-Умножение pool на replicas/workers определяет возможную нагрузку БД. Слишком маленький pool создаёт ожидание; слишком большой увеличивает contention и расходы.
+Умножение [pool](../common/GLOSSARY.md#term-pool) на [replicas](../common/GLOSSARY.md#term-replica)/workers определяет возможную нагрузку БД. Слишком маленький pool создаёт ожидание; слишком большой увеличивает [contention](../common/GLOSSARY.md#term-contention) и расходы.
 
 DB.Stats показывает, в частности, использование и ожидание. [database/sql](https://pkg.go.dev/database/sql).
 
@@ -68,7 +68,7 @@ func List(ctx context.Context, db *sql.DB, ownerID int64) ([]Order, error) {
 }
 ~~~
 
-Используется [таблица orders](../common/data/sql.md). OwnerID приходит из проверенного principal.
+Используется [таблица orders](../common/data/sql.md). OwnerID приходит из проверенного [principal](../common/GLOSSARY.md#term-principal).
 
 Rows.Close освобождает ресурс. Rows.Err проверяет ошибку, возникшую после успешного старта запроса во время итерации.
 
@@ -88,7 +88,7 @@ QueryRowContext возвращает один результат, а ошибк�
 
 BeginTx закрепляет последовательность операций за транзакционной сессией. Все связанные запросы выполняются через tx, а не частично через db.
 
-Defer Rollback обеспечивает завершение на ошибочном пути. Commit может вернуть ошибку с неопределённым исходом при сетевом сбое; повтор должен иметь соответствующий idempotency-протокол.
+Defer [Rollback](../common/GLOSSARY.md#term-rollback) обеспечивает завершение на ошибочном пути. [Commit](../common/GLOSSARY.md#term-commit) может вернуть ошибку с неопределённым исходом при сетевом сбое; повтор должен иметь соответствующий [idempotency](../common/GLOSSARY.md#term-idempotency)-протокол.
 
 [Полный пример inbox](idempotency.md).
 
@@ -102,10 +102,10 @@ Defer Rollback обеспечивает завершение на ошибочн
 
 Context ограничивает ожидание получения соединения и операции в пределах возможностей driver. Он не гарантирует универсальную отмену уже зафиксированного эффекта.
 
-Функция не сохраняет request context в глобальном объекте и не выполняет независимую durable job после завершения request.
+Функция не сохраняет request context в глобальном объекте и не выполняет независимую durable [job](../common/GLOSSARY.md#term-job) после завершения request.
 
 ## Тестирование
 
-Unit tests могут проверять mapping и бизнес-решение. Интеграционный тест на реальной СУБД проверяет SQL, constraints, isolation и locks.
+Модульные тесты могут проверять [преобразование данных](../common/GLOSSARY.md#term-data-mapping) и бизнес-правила. Интеграционный тест на реальной СУБД проверяет SQL, [ограничения целостности](../common/GLOSSARY.md#term-constraint), изоляцию и [блокировки](../common/GLOSSARY.md#term-lock).
 
 SQLite или mock driver не доказывают поведение PostgreSQL при конкуренции.

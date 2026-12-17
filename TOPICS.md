@@ -45,14 +45,14 @@
 
 [Главная раздела](php/README.md)
 
-- [PHP: язык, типы и функции](php/fundamentals.md) — PHP; Минимальная программа; Типы значений; Type declarations; Strict types.
-- [ООП в PHP: инкапсуляция, полиморфизм и наследование](php/oop.md) — Класс и объект; Инкапсуляция; Public, protected и private; Абстракция; Полиморфизм через interface.
-- [Классы, интерфейсы, traits и enums в PHP](php/interfaces.md) — Класс и объект; Интерфейс; Абстрактный класс; Trait; Композиция.
-- [Абстрактный класс в PHP](php/abstract-classes.md) — Отличие от обычного класса; Abstract method; Общий алгоритм с обязательным шагом; Роль final; Constructor.
+- [PHP: язык, типы и функции](php/fundamentals.md) — PHP; Минимальная программа; Типы значений; Объявления типов; Строгая типизация: strict_types.
+- [ООП в PHP: инкапсуляция, полиморфизм и наследование](php/oop.md) — Класс и объект; Инкапсуляция; Видимость: public, protected и private; Абстракция; Полиморфизм через интерфейс.
+- [Интерфейсы, enum и модификаторы PHP](php/interfaces.md) — Интерфейс; Связанные конструкции; Final и readonly; Enum; Совместимость типов: ковариантность и контравариантность.
+- [Абстрактный класс в PHP](php/abstract-classes.md) — Отличие от обычного класса; Abstract method; Общий алгоритм с обязательным шагом; Роль final; Конструктор.
 - [Trait в PHP](php/traits.md) — Отличие от интерфейса и наследования; Trait с явным требованием; Доступ к this; Конфликты имён; Приоритет методов.
 - [Copy-on-write, ссылки и clone в PHP](php/copy-on-write.md) — Массив по значению; Вложенные массивы; Строки; Передача массива в функцию; Reference через &.
-- [Выполнение PHP и память](php/runtime.md) — Runtime; PHP-FPM; CLI и queue workers; Долгоживущий HTTP server; Память и GC.
-- [PHP](php/basics.md) — Строгая типизация: strict_types; Readonly и изменяемость вложенных объектов; Интерфейс, абстрактный класс и trait; Память долгоживущего worker; Генераторы и потоковая обработка.
+- [Выполнение PHP и память](php/runtime.md) — Среда выполнения; PHP-FPM; Командная строка и обработчики очередей; Долгоживущий HTTP-сервер; Память и GC.
+- [Деньги и неизменяемые значения в PHP](php/basics.md) — Модель Money; минимальные денежные единицы; валюта; переполнение.
 - [Компоненты Laravel](php/laravel-components.md) — Router; Middleware; Request и FormRequest; Controller; Service Container.
 - [Eloquent и доступ к данным](php/eloquent.md) — Model; Mass assignment; Casts и DTO; Relations; N+1.
 - [Laravel](php/laravel.md) — Жизненный цикл HTTP-запроса; Время жизни зависимостей: bind, singleton, scoped; Eager loading и проблема N+1; Dispatch после commit и окно потери события; Timeout, повторная выдача и число попыток.
@@ -69,14 +69,14 @@
 
 [Главная раздела](go/README.md)
 
-- [Go: язык, типы и функции](go/fundamentals.md) — Go / Golang; Минимальная программа; Module и package; Переменные и constants; Основные типы.
-- [Массивы и slice в Go](go/arrays-slices.md) — Массив; Slice; Сравнение; Len и cap; Определение length и capacity.
-- [ООП в Go: инкапсуляция, полиморфизм и композиция](go/oop.md) — Struct и метод; Инкапсуляция на уровне package; Инкапсуляция бизнес-правила; Не выдавать изменяемые внутренности; Полиморфизм через interface.
-- [Интерфейсы в Go](go/interfaces.md) — Пример; Method sets; Узкие интерфейсы; Динамический тип и значение; Typed nil.
-- [Generics в Go](go/generics.md) — Type parameter; Constraint; Union и underlying type; Generic type; Generics и interface values.
-- [Go runtime, память и scheduler](go/runtime.md) — Runtime; Goroutine; Модель G, M и P; Блокирующий I/O; Stack и heap.
-- [Goroutine и конкурентное выполнение](go/goroutines.md) — Goroutine и thread; Жизнь main; Shared state; Data race и race condition; Cancellation.
-- [Каналы, select, mutex и sync.Map](go/concurrency.md) — Channel; Состояния канала; Закрытие; Select; Передача с cancellation.
+- [Go: язык, типы и функции](go/fundamentals.md) — Go / Golang; Минимальная программа; Модуль и пакет; Переменные и константы; Основные типы.
+- [Массивы и срезы (slice) в Go](go/arrays-slices.md) — Массив; Срез; Сравнение; Длина и ёмкость: len и cap; Пример изменения длины.
+- [ООП в Go: инкапсуляция, полиморфизм и композиция](go/oop.md) — Структура и метод; Инкапсуляция на уровне пакета; Инкапсуляция бизнес-правила; Не открывать прямой доступ к внутренним данным; Полиморфизм через интерфейс.
+- [Интерфейсы в Go](go/interfaces.md) — Пример; Набор методов; Узкие интерфейсы; Динамический тип и значение; Типизированный nil: значение nil внутри интерфейса.
+- [Дженерики (generics) в Go](go/generics.md) — Параметр типа; Ограничение типа; Объединение типов и базовый тип; Тип с параметром типа; Дженерики и интерфейсы.
+- [Выполнение Go: память и планировщик](go/runtime.md) — Среда выполнения; Горутина; Модель G, M и P; Ожидание ввода-вывода; Стек и куча.
+- [Горутины и конкурентное выполнение](go/goroutines.md) — Горутина и поток ОС; Завершение main; Общие данные; Гонка данных и гонка действий; Отмена работы.
+- [Каналы, select, mutex и sync.Map](go/concurrency.md) — Канал; Состояния канала; Закрытие; Select; Передача с возможностью отмены.
 - [Go / Golang](go/basics.md) — Goroutine и потоки ОС; Channels и mutex; Context и кооперативная отмена; Интерфейсы и typed nil; Slice, map и сборщик мусора.
 - [База данных и connection pool в Go](go/database.md) — Open и Ping; Pool; Чтение списка; Nullable значения; QueryRow.
 - [DDD-модель заказа на Go](go/domain.md) — Order aggregate; Граница модели; Факт оплаты; Проверки модели.

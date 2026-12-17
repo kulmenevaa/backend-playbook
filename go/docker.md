@@ -2,7 +2,7 @@
 
 [← Go](README.md) · [Главная](../README.md)
 
-Контейнеры, слои и диагностика: [общий раздел Docker](../common/infrastructure/docker.md).
+[Контейнеры](../common/GLOSSARY.md#term-container), слои и диагностика: [общий раздел Docker](../common/infrastructure/docker.md).
 
 ## Код: Go image
 
@@ -45,4 +45,4 @@ docker build -t backend-api:local .
 docker run --rm --name backend-api -p 127.0.0.1:8080:8080 backend-api:local
 ~~~
 
-EXPOSE документирует порт; публикацию делает -p. В другом терминале проверь HTTP endpoint и `docker stop backend-api`.
+EXPOSE документирует порт; публикацию делает -p. В другом терминале проверь [HTTP](../common/GLOSSARY.md#term-http) [endpoint](../common/GLOSSARY.md#term-endpoint) и `docker stop backend-api`.

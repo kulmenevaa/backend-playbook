@@ -43,25 +43,25 @@ func TestUnique(t *testing.T) {
 
 Httptest.NewRecorder проверяет handler без реального socket. Httptest.NewServer создаёт локальный сервер для проверки client/server взаимодействия.
 
-Полная integration-проверка proxy, TLS и сетевых отказов требует дополнительного окружения. Один recorder не воспроизводит все эти условия.
+Полная integration-проверка [proxy](../common/GLOSSARY.md#term-proxy), [TLS](../common/GLOSSARY.md#term-tls) и сетевых отказов требует дополнительного окружения. Один recorder не воспроизводит все эти условия.
 
 ## Race detector
 
-`go test -race ./...` проверяет runtime races на выполненных путях. Он не доказывает отсутствие logical lost update, deadlock и гонок в неисполненных ветках.
+`go test -race ./...` проверяет [runtime](../common/GLOSSARY.md#term-runtime) races на выполненных путях. Он не доказывает отсутствие logical [lost update](../common/GLOSSARY.md#term-lost-update), [deadlock](../common/GLOSSARY.md#term-deadlock) и гонок в неисполненных ветках.
 
-Shared fixture и t.Parallel требуют отдельного понимания владельца данных.
+Shared [fixture](../common/GLOSSARY.md#term-fixture) и t.Parallel требуют отдельного понимания владельца данных.
 
 ## Fuzzing
 
-Fuzz test проверяет свойства на генерируемом вводе. Полезные свойства: parse/serialize сохраняют допустимые значения, функция не panic на произвольном вводе, нормализация идемпотентна.
+Fuzz test проверяет свойства на генерируемом вводе. Полезные свойства: parse/serialize сохраняют допустимые значения, функция не [panic](../common/GLOSSARY.md#term-panic) на произвольном вводе, нормализация идемпотентна.
 
 Набор примеров дополняется свойством, а не копированием реализации в test.
 
 ## Benchmarks
 
-Benchmark измеряет выбранный участок с учётом allocations. Результат зависит от окружения, compiler, входных данных и настройки.
+Benchmark измеряет выбранный участок с учётом [allocations](../common/GLOSSARY.md#term-allocation). Результат зависит от окружения, compiler, входных данных и настройки.
 
-Benchmark map lookup не является замером всей API с БД и сетью.
+Benchmark map lookup не является замером всей [API](../common/GLOSSARY.md#term-api) с БД и сетью.
 
 ## Test doubles
 
@@ -73,4 +73,4 @@ Double выбирается по риску. Проверка только ко�
 
 Тест использует управляемые clocks, inputs и синхронизацию. Произвольный sleep вместо ожидания конкретного события делает его медленным и нестабильным.
 
-Timeout в тесте служит пределом зависания, но не должен быть единственной проверкой того, что конкурентная операция завершилась правильно.
+[Timeout](../common/GLOSSARY.md#term-timeout) в тесте служит пределом зависания, но не должен быть единственной проверкой того, что конкурентная операция завершилась правильно.

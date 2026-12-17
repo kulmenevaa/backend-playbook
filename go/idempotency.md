@@ -70,14 +70,14 @@ func ApplyCredit(ctx context.Context, db *sql.DB, event CreditEvent) error {
 }
 ~~~
 
-ON CONFLICT без возвращённой строки означает уже обработанный ID для этого consumer. Отложенный Rollback закрывает не изменившую данные транзакцию.
+ON CONFLICT без возвращённой строки означает уже обработанный ID для этого [consumer](../common/GLOSSARY.md#term-consumer). Отложенный [Rollback](../common/GLOSSARY.md#term-rollback) закрывает не изменившую данные [транзакцию](../common/GLOSSARY.md#term-transaction).
 
 Для нового события ошибка UPDATE, отсутствие счёта или переполнение bigint откатывают и marker.
 
 ## Связь с брокером
 
-При nil adapter подтверждает delivery; при ошибке выбирает retry/DLQ. Commit мог состояться при потерянном ответе: повтор встретит marker и не начислит деньги снова.
+При nil [adapter](../common/GLOSSARY.md#term-adapter) подтверждает [delivery](../common/GLOSSARY.md#term-delivery); при ошибке выбирает [retry](../common/GLOSSARY.md#term-retry)/DLQ. [Commit](../common/GLOSSARY.md#term-commit) мог состояться при потерянном ответе: повтор встретит marker и не начислит деньги снова.
 
-Источник должен быть аутентифицирован, schema и UUID проверяются validation-контрактом. Одинаковый ID с другим payload требует обнаружения нарушения.
+Источник должен быть аутентифицирован, schema и [UUID](../common/GLOSSARY.md#term-uuid) проверяются validation-контрактом. Одинаковый ID с другим [payload](../common/GLOSSARY.md#term-payload) требует обнаружения нарушения.
 
 Пример защищает эффект БД. Он не включает внешний платёж в SQL-транзакцию.

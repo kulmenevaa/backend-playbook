@@ -6,9 +6,9 @@
 
 ## Версии и Laravel
 
-Проверь версии командой `composer show sentry/sentry` и `composer show sentry/sentry-laravel` из корня приложения. Laravel adapter определяет совместимую версию базового SDK. Подключение framework integration: [Sentry Laravel](https://docs.sentry.io/platforms/php/guides/laravel/).
+Проверь версии командой `composer show sentry/sentry` и `composer show sentry/sentry-laravel` из корня приложения. Laravel [adapter](../common/GLOSSARY.md#term-adapter) определяет совместимую версию базового SDK. Подключение [framework](../common/GLOSSARY.md#term-framework) integration: [Sentry Laravel](https://docs.sentry.io/platforms/php/guides/laravel/).
 
-**В SDK 5.0** scope API изменился: вместо withScope используется withIsolationScope, тип — IsolationScope. Не копируй этот пример в SDK 4.x без адаптации. [Upgrade 4.x → 5.0](https://github.com/getsentry/sentry-php/blob/5.0.0/UPGRADE-5.0.md).
+**В SDK 5.0** scope [API](../common/GLOSSARY.md#term-api) изменился: вместо withScope используется withIsolationScope, тип — IsolationScope. Не копируй этот пример в SDK 4.x без адаптации. [Upgrade 4.x → 5.0](https://github.com/getsentry/sentry-php/blob/5.0.0/UPGRADE-5.0.md).
 
 ## Код: локальный контекст события
 

@@ -2,11 +2,11 @@
 
 [← Go](README.md) · [Главная](../README.md)
 
-Partitions, offsets и гарантии: [общий раздел Kafka](../common/messaging/kafka.md).
+[Partitions](../common/GLOSSARY.md#term-partition), [offsets](../common/GLOSSARY.md#term-offset) и гарантии: [общий раздел Kafka](../common/messaging/kafka.md).
 
 ## Код: commit после обработки в Go
 
-Фрагмент приложения с `github.com/segmentio/kafka-go`. Нужны брокер, topic `orders` и реализация идемпотентного `handle`.
+Фрагмент приложения с `github.com/segmentio/kafka-go`. Нужны [брокер](../common/GLOSSARY.md#term-broker), [topic](../common/GLOSSARY.md#term-topic) `orders` и реализация идемпотентного `handle`.
 
 ~~~go
 package consumer
@@ -42,6 +42,6 @@ func Run(ctx context.Context, handle func(context.Context, []byte) error) error 
 }
 ~~~
 
-`FetchMessage` не коммитит offset автоматически при чтении группы; CommitInterval=0 делает commit синхронным. Не подменяй его `ReadMessage`, если нужен ручной контроль. [Reader API](https://pkg.go.dev/github.com/segmentio/kafka-go#Reader.FetchMessage).
+`FetchMessage` не коммитит offset автоматически при чтении группы; CommitInterval=0 делает [commit](../common/GLOSSARY.md#term-commit) синхронным. Не подменяй его `ReadMessage`, если нужен ручной контроль. [Reader API](https://pkg.go.dev/github.com/segmentio/kafka-go#Reader.FetchMessage).
 
 Обработка здесь последовательная. Если параллелить, commit сообщения с большим offset также продвигает позицию за предыдущие сообщения partition. Нельзя коммитить offset 103, пока обработка 102 не завершена. [CommitMessages](https://pkg.go.dev/github.com/segmentio/kafka-go#Reader.CommitMessages).

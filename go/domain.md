@@ -2,7 +2,7 @@
 
 [← Go](README.md) · [DDD](../common/architecture/ddd.md) · [Clean Architecture](../common/architecture/clean-architecture.md)
 
-Агрегат защищает инвариант своими операциями. HTTP controller не должен напрямую менять приватные поля состояния.
+[Агрегат](../common/GLOSSARY.md#term-aggregate) защищает [инвариант](../common/GLOSSARY.md#term-invariant) своими операциями. [HTTP](../common/GLOSSARY.md#term-http) controller не должен напрямую менять приватные поля состояния.
 
 ## Order aggregate
 
@@ -73,17 +73,17 @@ func (o *Order) TotalCents() int64 {
 
 ## Граница модели
 
-Domain проверяет допустимость перехода и арифметики. Он не знает HTTP Request, SQL connection и брокер.
+Domain проверяет допустимость перехода и арифметики. Он не знает HTTP Request, SQL connection и [брокер](../common/GLOSSARY.md#term-broker).
 
-Application use case загружает агрегат, проверяет доступ, вызывает поведение и сохраняет состояние с expected version. Событие изменения сохраняется в outbox той же транзакцией.
+Application [use case](../common/GLOSSARY.md#term-use-case) загружает агрегат, проверяет доступ, вызывает поведение и сохраняет состояние с expected version. Событие изменения сохраняется в [outbox](../common/GLOSSARY.md#term-outbox) той же транзакцией.
 
-Private status не защищает от двух конкурентных экземпляров агрегата, загруженных из одной версии БД. Нужен optimistic version или подходящая блокировка persistence.
+Private status не защищает от двух конкурентных экземпляров агрегата, загруженных из одной версии БД. Нужен [optimistic version](../common/GLOSSARY.md#term-optimistic-lock) или подходящая блокировка persistence.
 
 ## Факт оплаты
 
 MarkPaid вызывается после подтверждённого факта оплаты по протоколу приложения. Сам метод не выполняет charge и не проверяет подпись webhook.
 
-Разделение не позволяет незаметно превратить сетевой timeout в локальный rollback выполненного платежа.
+Разделение не позволяет незаметно превратить сетевой [timeout](../common/GLOSSARY.md#term-timeout) в локальный [rollback](../common/GLOSSARY.md#term-rollback) выполненного платежа.
 
 ## Проверки модели
 

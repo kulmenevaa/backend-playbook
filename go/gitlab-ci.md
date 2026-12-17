@@ -2,7 +2,7 @@
 
 [← Go](README.md) · [Главная](../README.md)
 
-Jobs, artifacts и выпуск: [общий раздел GitLab CI](../common/infrastructure/gitlab-ci.md).
+[Jobs](../common/GLOSSARY.md#term-job), artifacts и выпуск: [общий раздел GitLab CI](../common/infrastructure/gitlab-ci.md).
 
 ## Код: test и build для Go
 

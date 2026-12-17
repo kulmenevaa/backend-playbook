@@ -2,7 +2,7 @@
 
 [← Главная](README.md)
 
-**Repository name:** `senior-backend-playbook`
+**Repository name:** `backend-playbook`
 
 **Description:**
 
@@ -31,7 +31,7 @@ git commit -m "docs: add senior backend interview playbook"
 Замени `YOUR_USERNAME` на свой логин:
 
 ~~~bash
-git remote add origin https://github.com/YOUR_USERNAME/senior-backend-playbook.git
+git remote add origin https://github.com/YOUR_USERNAME/backend-playbook.git
 git push -u origin main
 ~~~
 

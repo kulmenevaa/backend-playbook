@@ -6,7 +6,7 @@
 
 ## Генерация
 
-Предполагаются установленный protoc, plugins protoc-gen-go/protoc-gen-go-grpc в PATH, совместимые версии google.golang.org/grpc и google.golang.org/protobuf в go.mod и схема `proto/orders/v1/orders.proto`.
+Предполагаются установленный protoc, plugins protoc-gen-go/protoc-gen-go-[grpc](../common/GLOSSARY.md#term-grpc) в PATH, совместимые версии google.golang.org/grpc и google.golang.org/protobuf в go.mod и схема `proto/orders/v1/orders.proto`.
 
 Из корня этого проекта:
 
@@ -132,9 +132,9 @@ func main() {
 }
 ~~~
 
-Plaintext credentials здесь предназначены для локального loopback-примера. Защищённое взаимодействие использует TLS/mTLS по требованиям проекта.
+Plaintext credentials здесь предназначены для локального loopback-примера. Защищённое взаимодействие использует [TLS](../common/GLOSSARY.md#term-tls)/mTLS по требованиям проекта.
 
-NewClient создаёт channel без обязательной немедленной сетевой проверки. Успешный возврат конструктора не доказывает доступность сервера. Channel обычно переиспользуют между RPC. [NewClient API](https://pkg.go.dev/google.golang.org/grpc#NewClient).
+NewClient создаёт [channel](../common/GLOSSARY.md#term-channel) без обязательной немедленной сетевой проверки. Успешный возврат конструктора не доказывает доступность сервера. Channel обычно переиспользуют между [RPC](../common/GLOSSARY.md#term-rpc). [NewClient API](https://pkg.go.dev/google.golang.org/grpc#NewClient).
 
 ## Запуск
 
@@ -152,6 +152,6 @@ go run ./cmd/client
 
 Ожидаемый вывод клиента: `42 pending 12000 RUB`. До запуска должны быть сгенерированы файлы и разрешены зависимости.
 
-Для Id=0 сервер возвращает INVALID_ARGUMENT, для отсутствующего положительного Id — NOT_FOUND. После timeout клиент получает ошибку RPC; это не универсальное доказательство отсутствия эффекта у изменяющих методов.
+Для Id=0 сервер возвращает INVALID_ARGUMENT, для отсутствующего положительного Id — NOT_FOUND. После [timeout](../common/GLOSSARY.md#term-timeout) клиент получает ошибку RPC; это не универсальное доказательство отсутствия эффекта у изменяющих методов.
 
-Официальный пример генерации и API: [gRPC Go basics](https://grpc.io/docs/languages/go/basics/).
+Официальный пример генерации и [API](../common/GLOSSARY.md#term-api): [gRPC Go basics](https://grpc.io/docs/languages/go/basics/).

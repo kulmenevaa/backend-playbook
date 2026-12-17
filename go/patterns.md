@@ -2,7 +2,7 @@
 
 [← Go](README.md) · [Описание паттернов](../common/architecture/design-patterns.md)
 
-В Go композиция, interfaces и функции часто выражают паттерн без глубокой иерархии. Ниже независимые фрагменты пакетов; они не образуют один общий файл.
+В Go композиция, [interfaces](../common/GLOSSARY.md#term-interface) и функции часто выражают паттерн без глубокой иерархии. Ниже независимые фрагменты пакетов; они не образуют один общий файл.
 
 ## Strategy и simple factory
 
@@ -63,7 +63,7 @@ func (a MailAdapter) Send(to, text string) error {
 }
 ~~~
 
-Приложение зависит от Sender, adapter переводит вызов в API существующего Mailer. Замена API провайдера локализуется в adapter.
+Приложение зависит от Sender, [adapter](../common/GLOSSARY.md#term-adapter) переводит вызов в [API](../common/GLOSSARY.md#term-api) существующего Mailer. Замена API провайдера локализуется в adapter.
 
 ## Decorator
 
@@ -127,12 +127,12 @@ func (u GetOrder) Handle(ctx context.Context, id int64) (Order, error) {
 }
 ~~~
 
-Use case зависит от своего контракта, а PostgreSQL adapter реализует Repository. Реальный сценарий дополнительно учитывает principal и проверку доступа; transport DTO не обязан становиться доменной моделью.
+[Use case](../common/GLOSSARY.md#term-use-case) зависит от своего контракта, а PostgreSQL adapter реализует [Repository](../common/GLOSSARY.md#term-repository). Реальный сценарий дополнительно учитывает [principal](../common/GLOSSARY.md#term-principal) и проверку доступа; transport [DTO](../common/GLOSSARY.md#term-dto) не обязан становиться доменной моделью.
 
-Для изменяющего use case транзакционная граница должна охватывать весь инвариант, а не каждый repository отдельно.
+Для изменяющего use case транзакционная граница должна охватывать весь [инвариант](../common/GLOSSARY.md#term-invariant), а не каждый repository отдельно.
 
 ## Chain of Responsibility
 
-HTTP middleware принимает next handler, выполняет свою часть и передаёт управление дальше. Порядок задаёт, какие действия выполняются до и после следующего слоя.
+[HTTP](../common/GLOSSARY.md#term-http) [middleware](../common/GLOSSARY.md#term-middleware) принимает next handler, выполняет свою часть и передаёт управление дальше. Порядок задаёт, какие действия выполняются до и после следующего слоя.
 
 [Admission middleware](highload.md) отклоняет запрос до следующего слоя при заполнении capacity. Authentication middleware должно выполняться на выбранной границе доступа, независимо от бизнес-handler.

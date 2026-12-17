@@ -1,0 +1,34 @@
+# PHP и Laravel
+
+[← Главная](../README.md) · [Все темы](../TOPICS.md)
+
+## Язык
+
+| Статья | Содержание |
+|---|---|
+| [PHP: основы](fundamentals.md) | Определение языка, типы, переменные, функции, arrays, closures и Composer |
+| [ООП в PHP](oop.md) | Инкапсуляция, полиморфизм, наследование и композиция |
+| [Классы и интерфейсы](interfaces.md) | Объекты, видимость, interface, enum и variance |
+| [Абстрактные классы](abstract-classes.md) | Отличия от concrete class/interface, обязательные шаги и Template Method |
+| [Traits](traits.md) | Переиспользование, abstract requirements, конфликты, insteadof и as |
+| [Copy-on-write](copy-on-write.md) | Копирование массивов/строк, references, объекты, clone и foreach |
+| [Выполнение и память](runtime.md) | Opcodes, OPcache, FPM, CLI, workers и lifecycle |
+| [Типизация и значения](basics.md) | Strict types, readonly, генераторы и Money |
+
+## Laravel
+
+| Статья | Содержание |
+|---|---|
+| [Компоненты](laravel-components.md) | Router, middleware, FormRequest, container, providers, Resource, jobs и scheduler |
+| [Eloquent](eloquent.md) | ORM, models, relations, casts, mass assignment, N+1, chunks и scopes |
+| [Сценарии](laravel.md) | Lifecycle, время жизни DI, транзакция, очереди и outbox |
+| [REST endpoint](rest-api.md) | Маршрут, DTO, чтение заказа и controller |
+| [Безопасность](security.md) | Владелец объекта и allowlist сортировки |
+| [Тестирование](testing.md) | Feature-тест границы доступа |
+| [Sentry](sentry.md) | Integration и версии scope API |
+
+## Дизайн и примеры
+
+[Каждая буква SOLID](oop-solid.md) · [KISS/DRY/YAGNI](principles.md) · [Паттерны](patterns.md) · [Разборы оплаты и Money](practice.md)
+
+Базы, брокеры и архитектура находятся в [общих темах](../TOPICS.md). Именованные PHP-типы в примерах приложения размещаются в отдельных PSR-4 файлах.

@@ -105,7 +105,10 @@
 - [Репликация и отказоустойчивость БД](common/data/replication.md) — Primary и replicas; Асинхронная и синхронная репликация; Physical и logical replication; Replication lag; Read-your-writes.
 - [PostgreSQL](common/data/postgresql.md) — MVCC и VACUUM; Уровни изоляции PostgreSQL; Чтение EXPLAIN ANALYZE; B-tree, GIN и BRIN; Составные индексы и ведущие столбцы.
 - [MySQL / InnoDB](common/data/mysql.md) — Clustered index в InnoDB; Уровень изоляции InnoDB; Gap locks и next-key locks; Redo log и binlog; Online DDL и metadata locks.
-- [Elasticsearch](common/data/elasticsearch.md) — Text, keyword и анализ текста; Near real-time и refresh; Primary shards и replicas; Пагинация: search_after и PIT; Переиндексация и переключение alias.
+
+## Поиск
+
+- [Elasticsearch](common/search/elasticsearch.md) — Анализ текста; Видимость обновлений в поиске; Части индекса и реплики; Пагинация; Переиндексация.
 
 ## API
 

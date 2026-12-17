@@ -1,6 +1,6 @@
 # Elasticsearch
 
-[← Главная](../../README.md) · [Все темы](../../TOPICS.md)
+[← Поиск](../../TOPICS.md#поиск) · [Главная](../../README.md)
 
 **Elasticsearch** — поисковая система на основе [Lucene](../GLOSSARY.md#term-lucene). [Инвертированный индекс](../GLOSSARY.md#term-inverted-index) связывает термины с документами, позволяя выполнять полнотекстовый поиск. [Document](../GLOSSARY.md#term-document), [mapping](../GLOSSARY.md#term-mapping) и search semantics отличаются от SQL-строки и транзакционного остатка.
 

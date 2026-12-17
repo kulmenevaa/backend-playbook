@@ -87,7 +87,7 @@
 
 Логическое имя поискового индекса или набора индексов. Позволяет переключить целевой индекс без замены имени во всех клиентах.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-analyzer"></a>
 
@@ -111,7 +111,7 @@
 
 Единица данных поискового индекса с набором полей. Например, один JSON-документ может представлять один заказ.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-facets"></a>
 
@@ -119,7 +119,7 @@
 
 Группы значений и счётчиков для навигации по результатам поиска, например количество товаров по брендам или ценовым диапазонам.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-keyword"></a>
 
@@ -127,7 +127,7 @@
 
 Тип поля Elasticsearch для точного значения, подходящего фильтрам, сортировке и агрегациям без обычного полнотекстового разбиения.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-lucene"></a>
 
@@ -135,7 +135,7 @@
 
 Apache Lucene — библиотека на Java для индексации и поиска. Elasticsearch использует её как основу поиска; сама Lucene не предоставляет весь распределённый сервер Elasticsearch.
 
-Подробнее: [Apache Lucene](https://lucene.apache.org/core/), [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Apache Lucene](https://lucene.apache.org/core/), [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-near-real-time"></a>
 
@@ -143,7 +143,7 @@ Apache Lucene — библиотека на Java для индексации и 
 
 Режим почти реального времени: изменения становятся доступны поиску с небольшой задержкой, связанной с обновлением поискового представления.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-normalizer"></a>
 
@@ -151,7 +151,7 @@ Apache Lucene — библиотека на Java для индексации и 
 
 Нормализация значения keyword без превращения его в несколько поисковых токенов; например, приведение регистра.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-pit"></a>
 
@@ -159,7 +159,7 @@ Apache Lucene — библиотека на Java для индексации и 
 
 Сохранённое поисковое представление состояния индекса для серии запросов. Полезно для стабильного постраничного обхода.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-primary-shard"></a>
 
@@ -167,7 +167,7 @@ Apache Lucene — библиотека на Java для индексации и 
 
 Основной экземпляр части поискового индекса, которому соответствуют копии replica shards. Шард делит данные, а реплика дублирует их.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-refresh"></a>
 
@@ -175,7 +175,7 @@ Apache Lucene — библиотека на Java для индексации и 
 
 Операция, после которой новые изменения индекса становятся видимыми обычному поиску. Это не то же самое, что commit SQL-транзакции.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-reindex"></a>
 
@@ -183,7 +183,7 @@ Apache Lucene — библиотека на Java для индексации и 
 
 Перенос или повторное построение поискового представления. Изменения, возникающие во время переноса, требуют отдельного протокола синхронизации.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-text-field"></a>
 
@@ -191,7 +191,7 @@ Apache Lucene — библиотека на Java для индексации и 
 
 Тип Elasticsearch, для которого анализ текста формирует поисковые токены. Точное равенство исходной строке не является его единственной семантикой.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-tie-breaker"></a>
 
@@ -199,7 +199,7 @@ Apache Lucene — библиотека на Java для индексации и 
 
 Дополнительный ключ сортировки для однозначного порядка элементов с одинаковыми основными значениями. Без него страницы могут содержать пропуски или дубли.
 
-Подробнее: [Пагинация](data/elasticsearch.md).
+Подробнее: [Пагинация](search/elasticsearch.md).
 
 <a id="term-inverted-index"></a>
 
@@ -215,7 +215,7 @@ Apache Lucene — библиотека на Java для индексации и 
 
 Описание полей документа и правил их индексации: тип данных, анализ текста и другие параметры. Это схема поискового представления.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-search-index"></a>
 
@@ -223,7 +223,7 @@ Apache Lucene — библиотека на Java для индексации и 
 
 Логическое объединение документов с правилами описания полей и настройками поиска. Делится на шарды; понятие отличается от дополнительного индекса реляционной таблицы.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="term-search-token"></a>
 
@@ -231,7 +231,7 @@ Apache Lucene — библиотека на Java для индексации и 
 
 Элемент, полученный при анализе текста, часто слово или его нормализованная часть. Это другое значение слова token, чем токен аутентификации.
 
-Подробнее: [Elasticsearch](data/elasticsearch.md).
+Подробнее: [Elasticsearch](search/elasticsearch.md).
 
 <a id="group-data"></a>
 

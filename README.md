@@ -28,7 +28,11 @@
 | [Блокировки и Deadlock](common/data/locks.md) | Pessimistic/optimistic, NOWAIT, SKIP LOCKED |
 | [VACUUM](common/data/vacuum.md) | Очистка версий, autovacuum, ANALYZE и freeze |
 | [Репликация](common/data/replication.md) | Async/sync, lag, failover, backup, RPO/RTO |
-| СУБД | [PostgreSQL](common/data/postgresql.md) · [MySQL/InnoDB](common/data/mysql.md) · [Elasticsearch](common/data/elasticsearch.md) |
+| СУБД | [PostgreSQL](common/data/postgresql.md) · [MySQL/InnoDB](common/data/mysql.md) |
+
+## Поиск
+
+[Elasticsearch](common/search/elasticsearch.md) — полнотекстовый поиск, анализ текста, описание полей, части индекса и реплики, пагинация и переиндексация.
 
 ## API, архитектура и Highload
 

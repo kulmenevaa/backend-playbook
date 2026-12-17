@@ -82,3 +82,13 @@ ACK / commit обработанной позиции
 Алгоритм иллюстрирует границу. Запись marker отдельно от эффекта допускает потерю обработки. [Go-пример](../../go/idempotency.md).
 
 Смежные темы: [дедупликация и порядок](deduplication-ordering.md), [Outbox и Inbox](outbox-inbox.md), [Kafka](kafka.md), [RabbitMQ](rabbitmq.md).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](kafka.md)**<br>Kafka: журнал, partitions и brokers | [Брокеры и события](../../TOPICS.md#брокеры-и-события) | **[Далее →](deduplication-ordering.md)**<br>Дедупликация и порядок сообщений |
+
+<!-- section-nav:end -->

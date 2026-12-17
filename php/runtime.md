@@ -58,3 +58,13 @@ composer show
 SIGTERM позволяет закончить текущее задание за отведённое время. SIGKILL не предоставляет такой возможности.
 
 [Жизненный цикл Laravel](laravel.md) · [Linux](../common/infrastructure/linux.md)
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](copy-on-write.md)**<br>Copy-on-write, ссылки и clone в PHP | [PHP и Laravel](README.md) | **[Далее →](basics.md)**<br>Деньги и неизменяемые значения в PHP |
+
+<!-- section-nav:end -->

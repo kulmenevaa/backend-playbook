@@ -83,3 +83,13 @@ EXPLAIN ANALYZE доступен начиная с MySQL 8.0.18 и реальн�
 Два workers с SKIP LOCKED могут забрать разные задания. Потеря соединения до commit освобождает блокировки и откатывает [claim](../GLOSSARY.md#term-claim). После commit задание уже processing: для повторной выдачи нужен срок аренды. Owner token или [fencing version](../GLOSSARY.md#term-fencing) мешает старому worker завершить задание после передачи новому.
 
 **Типичная ошибка:** утверждать, что REPEATABLE READ одинаково работает для обычного SELECT и SELECT FOR UPDATE.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](postgresql.md)**<br>PostgreSQL | [Базы данных](../../TOPICS.md#базы-данных) | Конец раздела |
+
+<!-- section-nav:end -->

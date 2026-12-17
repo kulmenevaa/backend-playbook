@@ -83,3 +83,13 @@ LRU ориентируется на давность использования,
 Hit ratio рассматривается вместе с [latency](../GLOSSARY.md#term-latency), стоимостью miss, eviction rate и нагрузкой источника. Высокий hit ratio не гарантирует, что оставшиеся misses не перегружают БД.
 
 [Highload](highload.md) · [Согласованность](distributed-systems.md)
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](highload.md)**<br>Highload | [Архитектура](../../TOPICS.md#архитектура) | **[Далее →](system-design.md)**<br>System Design |
+
+<!-- section-nav:end -->

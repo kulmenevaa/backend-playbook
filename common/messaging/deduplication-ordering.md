@@ -88,3 +88,13 @@ incoming_version > last_version + 1:
 Варианты: блокировать только [aggregate](../GLOSSARY.md#term-aggregate), восстанавливать по версии либо принять обработку вне порядка по бизнес-контракту. Совместить пропуск любого события и строгую последовательность всех эффектов без дополнительного протокола нельзя.
 
 [Гарантии доставки](delivery-guarantees.md) · [Outbox](outbox-inbox.md) · [Consumer на Go](../../go/idempotency.md)
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](delivery-guarantees.md)**<br>Гарантии доставки и обработки | [Брокеры и события](../../TOPICS.md#брокеры-и-события) | **[Далее →](outbox-inbox.md)**<br>Transactional Outbox и Inbox |
+
+<!-- section-nav:end -->

@@ -90,3 +90,13 @@ ss -s
 Эти команды читают состояние. Имена, доступность утилит и права зависят от окружения.
 
 [Linux](../infrastructure/linux.md) · [Docker](../infrastructure/docker.md) · [Go runtime](../../go/runtime.md)
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| — | [Основы backend](../../TOPICS.md#основы-backend) | **[Далее →](network.md)**<br>Сети и путь backend-запроса |
+
+<!-- section-nav:end -->

@@ -56,3 +56,13 @@ func Consume(
 [Ack](../common/GLOSSARY.md#term-ack-nack) отправляется в том же [channel](../common/GLOSSARY.md#term-channel), которому принадлежит [delivery](../common/GLOSSARY.md#term-delivery) tag. Не подтверждай несколько сообщений через multiple, если предыдущие ещё не обработаны.
 
 Базовый [API](../common/GLOSSARY.md#term-api) клиента: [RabbitMQ Go tutorial](https://www.rabbitmq.com/tutorials/tutorial-two-go).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](grpc.md)**<br>gRPC на Go | [Go](README.md) | **[Далее →](kafka.md)**<br>Kafka: consumer на Go |
+
+<!-- section-nav:end -->

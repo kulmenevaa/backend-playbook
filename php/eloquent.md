@@ -102,3 +102,13 @@ Global scopes имеют широкую область влияния и мог�
 Eloquent не устраняет гонку read-modify-save. Атомарный UPDATE с условием версии/состояния и проверкой числа строк часто выражает [инвариант](../common/GLOSSARY.md#term-invariant) точнее.
 
 [Locks](../common/data/locks.md) · [Индексы](../common/data/indexes.md) · [Планы](../common/data/query-plans.md)
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](laravel-components.md)**<br>Компоненты Laravel | [PHP и Laravel](README.md) | **[Далее →](laravel.md)**<br>Laravel |
+
+<!-- section-nav:end -->

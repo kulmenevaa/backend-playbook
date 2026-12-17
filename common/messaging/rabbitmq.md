@@ -48,3 +48,13 @@ CREATE TABLE processed_events (
 Падение после [commit](../GLOSSARY.md#term-commit) БД до ack приводит к повторной доставке. Unroutable publish проверяется через returns, [poison message](../GLOSSARY.md#term-poison-message) — через ограничение повторов и DLQ. Недоступный [DLX](../GLOSSARY.md#term-dlx) требует отдельной проверки гарантий dead-lettering выбранного типа очереди и конфигурации.
 
 **Типичная ошибка:** считать, что durable + ack обеспечивают exactly-once для внешнего [API](../GLOSSARY.md#term-api).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| — | [Брокеры и события](../../TOPICS.md#брокеры-и-события) | **[Далее →](kafka.md)**<br>Kafka: журнал, partitions и brokers |
+
+<!-- section-nav:end -->

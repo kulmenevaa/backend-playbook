@@ -89,3 +89,13 @@ WeightBasedRate может реализовать ShippingRate, не меняя 
 ## D — Dependency Inversion Principle
 
 DeliveryPrice знает ShippingRate, а concrete adapter реализует эту потребность. [Framework](../common/GLOSSARY.md#term-framework) provider выбирает реализацию. Constructor injection передаёт объект, а DIP определяет, от чьего контракта зависит правило.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](sentry.md)**<br>Sentry для PHP и Laravel | [PHP и Laravel](README.md) | **[Далее →](principles.md)**<br>KISS, DRY и YAGNI на PHP |
+
+<!-- section-nav:end -->

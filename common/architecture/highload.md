@@ -139,3 +139,13 @@ Retry на API, SDK, proxy и [consumer](../GLOSSARY.md#term-consumer) одно�
 Fallback должен быть корректным для бизнеса. Устаревший каталог может быть допустим; устаревшее разрешение на выдачу чужого документа — нет.
 
 Связанные темы: [кеширование](caching.md), [модель данных](../data/modeling.md), [репликация](../data/replication.md), [наблюдаемость](../observability/grafana.md).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](saga.md)**<br>Saga | [Архитектура](../../TOPICS.md#архитектура) | **[Далее →](caching.md)**<br>Кеширование |
+
+<!-- section-nav:end -->

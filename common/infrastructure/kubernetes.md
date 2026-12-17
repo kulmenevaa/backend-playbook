@@ -118,3 +118,13 @@ kubectl rollout status deployment/backend-api
 Pending часто связан с планированием и ресурсами; ImagePullBackOff — с получением образа; CrashLoopBackOff — с повторным завершением процесса. OOMKilled требует проверки memory limit и поведения приложения. Running/NotReady означает, что контейнер запущен, но готовность к трафику не подтверждена. [Rollback](../GLOSSARY.md#term-rollback) образа не отменяет миграцию БД.
 
 **Типичная ошибка:** говорить, что Running означает готовность приложения обслуживать запросы.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](docker.md)**<br>Docker | [Инфраструктура и выпуск](../../TOPICS.md#инфраструктура-и-выпуск) | **[Далее →](git.md)**<br>Git |
+
+<!-- section-nav:end -->

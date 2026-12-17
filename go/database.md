@@ -109,3 +109,13 @@ Context ограничивает ожидание получения соеди�
 Модульные тесты могут проверять [преобразование данных](../common/GLOSSARY.md#term-data-mapping) и бизнес-правила. Интеграционный тест на реальной СУБД проверяет SQL, [ограничения целостности](../common/GLOSSARY.md#term-constraint), изоляцию и [блокировки](../common/GLOSSARY.md#term-lock).
 
 SQLite или mock driver не доказывают поведение PostgreSQL при конкуренции.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](highload.md)**<br>Ограничение конкурентности HTTP на Go | [Go](README.md) | **[Далее →](idempotency.md)**<br>Идемпотентный consumer и Inbox на Go |
+
+<!-- section-nav:end -->

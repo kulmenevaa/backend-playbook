@@ -36,3 +36,13 @@ function reportConsumerFailure(\Throwable $error, string $requestId): void
 Request id не помещён в tag, чтобы не строить бессмысленную группировку по уникальному значению. Вызов показан для явно выбранного ручного пути reporting. Если integration сама зарегистрирует этот же exception, второй вызов не нужен.
 
 В SDK 4.x соответствующая пара — `withScope` и `Sentry\State\Scope`. Переход на новый major проверяют по upgrade guide; настройки приватности нельзя переносить вслепую.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](testing.md)**<br>Тестирование Laravel | [PHP и Laravel](README.md) | **[Далее →](oop-solid.md)**<br>ООП и SOLID: примеры на PHP |
+
+<!-- section-nav:end -->

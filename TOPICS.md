@@ -37,13 +37,15 @@
 
 ## Основы backend
 
+**[Начать раздел →](common/fundamentals/operating-system.md)**
+
 - [Процессы, потоки и память](common/fundamentals/operating-system.md) — Программа и процесс; Thread; Concurrency и parallelism; CPU-bound и I/O-bound; Виртуальная память.
 - [Сети и путь backend-запроса](common/fundamentals/network.md) — Клиент и сервер; IP и порт; DNS; TCP; UDP и QUIC.
 - [Алгоритмы, сложность и структуры данных](common/fundamentals/data-structures.md) — Алгоритм; Сложность; Массив и список; Hash table; Stack и queue.
 
 ## PHP и Laravel
 
-[Главная раздела](php/README.md)
+[Главная раздела](php/README.md) · **[Начать раздел →](php/fundamentals.md)**
 
 - [PHP: язык, типы и функции](php/fundamentals.md) — PHP; Минимальная программа; Типы значений; Объявления типов; Строгая типизация: strict_types.
 - [ООП в PHP: инкапсуляция, полиморфизм и наследование](php/oop.md) — Класс и объект; Инкапсуляция; Видимость: public, protected и private; Абстракция; Полиморфизм через интерфейс.
@@ -59,15 +61,15 @@
 - [REST endpoint на Laravel](php/rest-api.md) — Маршрут; DTO представления; Чтение данных; Controller; Поведение.
 - [Авторизация и безопасные запросы в Laravel](php/security.md) — Код: выборка в границе владельца; Код: allowlist сортировки.
 - [Тестирование Laravel](php/testing.md) — Код: тест доступа к чужому заказу.
+- [Sentry для PHP и Laravel](php/sentry.md) — Версии и Laravel; Код: локальный контекст события.
 - [ООП и SOLID: примеры на PHP](php/oop-solid.md) — Код: цена доставки через контракт; Контракт тарифа; S — Single Responsibility Principle; O — Open/Closed Principle; L — Liskov Substitution Principle.
 - [KISS, DRY и YAGNI на PHP](php/principles.md) — Единое правило email; Применение принципов.
 - [Паттерны на PHP](php/patterns.md) — Контракт отправки; Adapter; Decorator; Factory Method; Observer.
-- [Sentry для PHP и Laravel](php/sentry.md) — Версии и Laravel; Код: локальный контекст события.
 - [Разборы PHP и Laravel](php/practice.md) — Риски незащищённого сценария оплаты; Границы денежной модели; Атомарная смена состояния.
 
 ## Go
 
-[Главная раздела](go/README.md)
+[Главная раздела](go/README.md) · **[Начать раздел →](go/fundamentals.md)**
 
 - [Go: язык, типы и функции](go/fundamentals.md) — Go / Golang; Минимальная программа; Модуль и пакет; Переменные и константы; Основные типы.
 - [Массивы и срезы (slice) в Go](go/arrays-slices.md) — Массив; Срез; Сравнение; Длина и ёмкость: len и cap; Пример изменения длины.
@@ -78,21 +80,23 @@
 - [Горутины и конкурентное выполнение](go/goroutines.md) — Горутина и поток ОС; Завершение main; Общие данные; Гонка данных и гонка действий; Отмена работы.
 - [Каналы, select, mutex и sync.Map](go/concurrency.md) — Канал; Состояния канала; Закрытие; Select; Передача с возможностью отмены.
 - [Go / Golang](go/basics.md) — Goroutine и потоки ОС; Channels и mutex; Context и кооперативная отмена; Интерфейсы и typed nil; Slice, map и сборщик мусора.
+- [Ограничение конкурентности HTTP на Go](go/highload.md) — Middleware; Область ограничения; Concurrency limit и rate limit; Повтор клиента.
 - [База данных и connection pool в Go](go/database.md) — Open и Ping; Pool; Чтение списка; Nullable значения; QueryRow.
-- [DDD-модель заказа на Go](go/domain.md) — Order aggregate; Граница модели; Факт оплаты; Проверки модели.
-- [Паттерны на Go](go/patterns.md) — Strategy и simple factory; Adapter; Decorator; Input port use case; Chain of Responsibility.
 - [Идемпотентный consumer и Inbox на Go](go/idempotency.md) — Marker и бизнес-эффект в одной транзакции; Связь с брокером.
 - [HTTP-клиент на Go](go/http.md) — Код: таймаут исходящего HTTP в Go.
 - [gRPC на Go](go/grpc.md) — Генерация; Сервер; Клиент; Запуск.
-- [Ограничение конкурентности HTTP на Go](go/highload.md) — Middleware; Область ограничения; Concurrency limit и rate limit; Повтор клиента.
-- [Тестирование Go](go/testing.md) — Table-driven test; HTTP handler; Race detector; Fuzzing; Benchmarks.
-- [Разборы кода на Go](go/practice.md) — 1. Go: удалить дубли, сохранив порядок; 2. Go: штатно остановить HTTP-сервер.
 - [RabbitMQ: consumer на Go](go/rabbitmq.md) — Код: ручной ack в Go.
 - [Kafka: consumer на Go](go/kafka.md) — Код: commit после обработки в Go.
+- [DDD-модель заказа на Go](go/domain.md) — Order aggregate; Граница модели; Факт оплаты; Проверки модели.
+- [Паттерны на Go](go/patterns.md) — Strategy и simple factory; Adapter; Decorator; Input port use case; Chain of Responsibility.
+- [Тестирование Go](go/testing.md) — Table-driven test; HTTP handler; Race detector; Fuzzing; Benchmarks.
+- [Разборы кода на Go](go/practice.md) — 1. Go: удалить дубли, сохранив порядок; 2. Go: штатно остановить HTTP-сервер.
 - [Docker для Go](go/docker.md) — Код: Go image.
 - [GitLab CI для Go](go/gitlab-ci.md) — Код: test и build для Go.
 
 ## Базы данных
+
+**[Начать раздел →](common/data/sql.md)**
 
 - [SQL](common/data/sql.md) — LEFT JOIN и расположение условий; EXISTS, IN и JOIN; Причины выбора полного сканирования; GROUP BY и оконные функции; Конкурентные изменения и транзакции.
 - [Модель данных, constraints, partitioning и sharding](common/data/modeling.md) — Ключи; Constraints; Нормализация; Денормализация; Индекс, partition и shard.
@@ -108,14 +112,20 @@
 
 ## Поиск
 
+**[Начать раздел →](common/search/elasticsearch.md)**
+
 - [Elasticsearch](common/search/elasticsearch.md) — Анализ текста; Видимость обновлений в поиске; Части индекса и реплики; Пагинация; Переиндексация.
 
 ## API
+
+**[Начать раздел →](common/api/rest.md)**
 
 - [REST API](common/api/rest.md) — Ограничения REST; Ресурсы и операции; Методы, безопасность и идемпотентность; Коды ответа; Создание ресурса.
 - [gRPC и Protocol Buffers](common/api/grpc.md) — RPC и контракт; Четыре вида вызова; Protobuf-схема; Совместимость protobuf; Deadline и cancellation.
 
 ## Архитектура
+
+**[Начать раздел →](common/architecture/oop-solid.md)**
 
 - [ООП и SOLID](common/architecture/oop-solid.md) — Инкапсуляция; Абстракция; Полиморфизм и композиция; S — Single Responsibility Principle; O — Open/Closed Principle.
 - [KISS, DRY, YAGNI и другие принципы](common/architecture/principles.md) — KISS — Keep It Simple, Stupid; DRY — Don't Repeat Yourself; YAGNI — You Aren't Gonna Need It; Separation of Concerns; Composition over Inheritance.
@@ -134,6 +144,8 @@
 
 ## Брокеры и события
 
+**[Начать раздел →](common/messaging/rabbitmq.md)**
+
 - [RabbitMQ](common/messaging/rabbitmq.md) — Exchange, queue и binding; Publisher confirms и consumer acknowledgements; Durability и quorum queues; Повтор после commit до ack; Prefetch и политика повторов.
 - [Kafka: журнал, partitions и brokers](common/messaging/kafka.md) — Topic, partition, offset; Broker; Выбор broker клиентом; Key и выбор partition; Leader, ISR и controller.
 - [Гарантии доставки и обработки](common/messaging/delivery-guarantees.md) — At-most-once; At-least-once; Exactly-once; ACK; NACK и reject.
@@ -141,6 +153,8 @@
 - [Transactional Outbox и Inbox](common/messaging/outbox-inbox.md) — Dual write; Локальная атомарность; Схема PostgreSQL; Claim с арендой; Завершение.
 
 ## Инфраструктура и выпуск
+
+**[Начать раздел →](common/infrastructure/linux.md)**
 
 - [Linux](common/infrastructure/linux.md) — Load average и загрузка CPU; Доступная память и cgroup limits; SIGTERM и SIGKILL; Диски, inode и открытые файлы; File descriptors и лимиты процесса.
 - [Docker](common/infrastructure/docker.md) — Контейнеры и изоляция; Multi-stage build; Секреты при сборке; Bind mount и volume; PID 1 и обработка сигналов.
@@ -150,10 +164,14 @@
 
 ## Наблюдаемость
 
+**[Начать раздел →](common/observability/grafana.md)**
+
 - [Grafana, метрики и observability](common/observability/grafana.md) — Grafana и источники данных; Metrics, logs и traces; Агрегация histogram и p95; Cardinality и labels; Alerting по влиянию на пользователя.
 - [Sentry](common/observability/sentry.md) — Контекст ошибки и группировка событий; Дублирование reporting; Ожидаемые ошибки и окончательный failure; Изоляция контекста workers; Sampling и очистка данных.
 
 ## Разборы
+
+**[Начать раздел →](common/practice/coding.md)**
 
 - [SQL и идемпотентность: разборы кода](common/practice/coding.md) — 1. PostgreSQL: обработать событие один раз для счётчика; 2. SQL: клиенты с тремя оплаченными заказами.
 - [Инциденты для senior-интервью](common/practice/incidents.md) — 1. После релиза выросла задержка API; 2. RabbitMQ очередь растёт, consumers живы; 3. Деньги списались дважды; 4. Pod постоянно перезапускается; 5. WebSocket событие «пришло через десять секунд».

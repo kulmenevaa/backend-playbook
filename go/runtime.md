@@ -77,3 +77,13 @@ go build -gcflags=-m ./...
 `context.Context` сообщает об отмене, но не освобождает все ресурсы автоматически. В коде нужны вызовы `cancel`, `Close`, проверка `Rows.Err` и корректное завершение [отправителей](../common/GLOSSARY.md#term-producer) и получателей сообщений.
 
 Примеры: [каналы и sync.Map](concurrency.md), [завершение HTTP-сервера](practice.md), [ограничение одновременной работы](highload.md).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](generics.md)**<br>Дженерики (generics) в Go | [Go](README.md) | **[Далее →](goroutines.md)**<br>Горутины и конкурентное выполнение |
+
+<!-- section-nav:end -->

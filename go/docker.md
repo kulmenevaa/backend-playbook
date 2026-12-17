@@ -46,3 +46,13 @@ docker run --rm --name backend-api -p 127.0.0.1:8080:8080 backend-api:local
 ~~~
 
 EXPOSE документирует порт; публикацию делает -p. В другом терминале проверь [HTTP](../common/GLOSSARY.md#term-http) [endpoint](../common/GLOSSARY.md#term-endpoint) и `docker stop backend-api`.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](practice.md)**<br>Разборы кода на Go | [Go](README.md) | **[Далее →](gitlab-ci.md)**<br>GitLab CI для Go |
+
+<!-- section-nav:end -->

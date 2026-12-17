@@ -155,3 +155,13 @@ go run ./cmd/client
 Для Id=0 сервер возвращает INVALID_ARGUMENT, для отсутствующего положительного Id — NOT_FOUND. После [timeout](../common/GLOSSARY.md#term-timeout) клиент получает ошибку RPC; это не универсальное доказательство отсутствия эффекта у изменяющих методов.
 
 Официальный пример генерации и [API](../common/GLOSSARY.md#term-api): [gRPC Go basics](https://grpc.io/docs/languages/go/basics/).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](http.md)**<br>HTTP-клиент на Go | [Go](README.md) | **[Далее →](rabbitmq.md)**<br>RabbitMQ: consumer на Go |
+
+<!-- section-nav:end -->

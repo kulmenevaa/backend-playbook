@@ -112,3 +112,12 @@ func main() {
 
 Shutdown не закрывает автоматически hijacked [WebSocket](../common/GLOSSARY.md#term-websocket)-соединения — для них нужен отдельный учёт и drain. Пять секунд — выбранный бюджет завершения сервера. Для Docker/Kubernetes адрес меняется на `:8080`, иначе сервер слушает только loopback [контейнера](../common/GLOSSARY.md#term-container). Другие HTTP-таймауты задаются по требованиям streaming/размера тела.
 
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](testing.md)**<br>Тестирование Go | [Go](README.md) | **[Далее →](docker.md)**<br>Docker для Go |
+
+<!-- section-nav:end -->

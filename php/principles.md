@@ -39,3 +39,13 @@ final readonly class EmailAddress
 **YAGNI:** поддержка выдуманных провайдеров, расширений синтаксиса и динамического DSL не добавляется без требования.
 
 Value object не доказывает владение почтой. Для этого нужен отдельный verification-процесс.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](oop-solid.md)**<br>ООП и SOLID: примеры на PHP | [PHP и Laravel](README.md) | **[Далее →](patterns.md)**<br>Паттерны на PHP |
+
+<!-- section-nav:end -->

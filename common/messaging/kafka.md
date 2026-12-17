@@ -96,3 +96,13 @@ Compaction сохраняет актуальные значения по клю�
 Контролируются lag и возраст обработки, under-replicated partitions, ISR changes, ошибки producer, storage и перекос ключей. Большое число partitions увеличивает parallelism, но также metadata, recovery и coordination overhead.
 
 [Дедупликация и порядок](deduplication-ordering.md) · [Outbox](outbox-inbox.md) · [Retry и DLQ](delivery-guarantees.md)
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](rabbitmq.md)**<br>RabbitMQ | [Брокеры и события](../../TOPICS.md#брокеры-и-события) | **[Далее →](delivery-guarantees.md)**<br>Гарантии доставки и обработки |
+
+<!-- section-nav:end -->

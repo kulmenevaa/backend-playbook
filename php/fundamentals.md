@@ -137,3 +137,13 @@ Throwable объединяет Exception и Error. Try/catch позволяет 
 Composer управляет пакетами и автозагрузкой. `composer.lock` [фиксирует выбранные версии](../common/GLOSSARY.md#term-dependency-lock-file), а [PSR-4](../common/GLOSSARY.md#term-psr4) связывает пространство имён с путём класса.
 
 Каждый именованный класс примеров находится в своём PSR-4 файле, если показан как часть приложения.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| — | [PHP и Laravel](README.md) | **[Далее →](oop.md)**<br>ООП в PHP: инкапсуляция, полиморфизм и наследование |
+
+<!-- section-nav:end -->

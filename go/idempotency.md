@@ -81,3 +81,13 @@ ON CONFLICT без возвращённой строки означает уже
 Источник должен быть аутентифицирован, schema и [UUID](../common/GLOSSARY.md#term-uuid) проверяются validation-контрактом. Одинаковый ID с другим [payload](../common/GLOSSARY.md#term-payload) требует обнаружения нарушения.
 
 Пример защищает эффект БД. Он не включает внешний платёж в SQL-транзакцию.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](database.md)**<br>База данных и connection pool в Go | [Go](README.md) | **[Далее →](http.md)**<br>HTTP-клиент на Go |
+
+<!-- section-nav:end -->

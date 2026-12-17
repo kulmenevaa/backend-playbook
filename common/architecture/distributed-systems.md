@@ -71,3 +71,13 @@ Write side защищает инварианты, read side строит удо�
 [Fencing token](../GLOSSARY.md#term-fencing) позволяет защищаемому ресурсу отвергать устаревшего владельца по монотонной версии. Сам [lock](../GLOSSARY.md#term-lock)-service без проверки токена в ресурсе не запрещает поздний side effect.
 
 Смежные темы: [Outbox](../messaging/outbox-inbox.md), [Saga](saga.md), [репликация](../data/replication.md).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](monolith-microservices.md)**<br>Монолит, микросервисы и распределённые системы | [Архитектура](../../TOPICS.md#архитектура) | **[Далее →](saga.md)**<br>Saga |
+
+<!-- section-nav:end -->

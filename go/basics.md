@@ -107,3 +107,13 @@ Race detector находит гонки только на выполненных
 `defer` и LIFO, pointer/value [receiver](../common/GLOSSARY.md#term-receiver), [escape analysis](../common/GLOSSARY.md#term-escape-analysis), pprof, pool `database/sql`, `rows.Close` и `rows.Err`, graceful shutdown, table-driven tests, [generics](../common/GLOSSARY.md#term-generics).
 
 **Типичная ошибка:** запускать goroutine на каждый элемент неограниченного потока и называть это worker pool.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](concurrency.md)**<br>Каналы, select, mutex и sync.Map | [Go](README.md) | **[Далее →](highload.md)**<br>Ограничение конкурентности HTTP на Go |
+
+<!-- section-nav:end -->

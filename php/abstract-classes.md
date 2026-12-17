@@ -142,3 +142,13 @@ Interface подходит для сменных [adapters](../common/GLOSSARY.m
 Если разделяется только несколько независимых вспомогательных методов, возможен [trait](traits.md). Если поведение требуется заменять отдельно, часто проще композиция через dependency.
 
 Родитель не должен превращаться в универсальный BaseService с unrelated SQL, email, [cache](../common/GLOSSARY.md#term-cache) и [HTTP](../common/GLOSSARY.md#term-http): такое общее основание связывает разные причины изменения.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](interfaces.md)**<br>Интерфейсы, enum и модификаторы PHP | [PHP и Laravel](README.md) | **[Далее →](traits.md)**<br>Trait в PHP |
+
+<!-- section-nav:end -->

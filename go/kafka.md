@@ -45,3 +45,13 @@ func Run(ctx context.Context, handle func(context.Context, []byte) error) error 
 `FetchMessage` не коммитит offset автоматически при чтении группы; CommitInterval=0 делает [commit](../common/GLOSSARY.md#term-commit) синхронным. Не подменяй его `ReadMessage`, если нужен ручной контроль. [Reader API](https://pkg.go.dev/github.com/segmentio/kafka-go#Reader.FetchMessage).
 
 Обработка здесь последовательная. Если параллелить, commit сообщения с большим offset также продвигает позицию за предыдущие сообщения partition. Нельзя коммитить offset 103, пока обработка 102 не завершена. [CommitMessages](https://pkg.go.dev/github.com/segmentio/kafka-go#Reader.CommitMessages).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](rabbitmq.md)**<br>RabbitMQ: consumer на Go | [Go](README.md) | **[Далее →](domain.md)**<br>DDD-модель заказа на Go |
+
+<!-- section-nav:end -->

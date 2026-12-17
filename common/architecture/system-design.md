@@ -85,3 +85,13 @@ CREATE TABLE idempotency_requests (
 Распределение по conversation id сохраняет локальность потока, но популярный диалог может стать [hot key](../GLOSSARY.md#term-hot-key). [Partitioning](../GLOSSARY.md#term-partitioning) истории, retention и архив выбираются по распределению размеров и запросов. [Rolling deploy](../GLOSSARY.md#term-rollout) дренирует соединения и предусматривает reconnect.
 
 [Highload](highload.md) · [WebSocket](http-websocket.md) · [Дедупликация и порядок](../messaging/deduplication-ordering.md)
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](caching.md)**<br>Кеширование | [Архитектура](../../TOPICS.md#архитектура) | **[Далее →](http-websocket.md)**<br>HTTP, сеть и WebSocket |
+
+<!-- section-nav:end -->

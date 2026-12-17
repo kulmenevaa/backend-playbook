@@ -172,3 +172,13 @@ final class OrderPaidDispatcher
 Command представляет намерение выполнить действие. [Job](../common/GLOSSARY.md#term-job) экспорта может быть command, но его сериализация и очередь требуют отдельного [retry](../common/GLOSSARY.md#term-retry)/idempotency-контракта.
 
 Использование интерфейса не требует превращать каждую функцию в отдельный паттерн.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](principles.md)**<br>KISS, DRY и YAGNI на PHP | [PHP и Laravel](README.md) | **[Далее →](practice.md)**<br>Разборы PHP и Laravel |
+
+<!-- section-nav:end -->

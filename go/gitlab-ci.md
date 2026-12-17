@@ -54,3 +54,13 @@ build:
 ~~~
 
 Runner должен поддерживать race detector (CGO/toolchain) и целевую архитектуру. Для внешних интеграционных тестов нужны отдельные services и конфигурация. Перед переносом проверь YAML в GitLab CI Lint.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](docker.md)**<br>Docker для Go | [Go](README.md) | Конец раздела |
+
+<!-- section-nav:end -->

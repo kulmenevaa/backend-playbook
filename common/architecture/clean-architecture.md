@@ -75,3 +75,13 @@ Ports and Adapters выражает сходную идею через вход�
 Наличие каталогов Domain/Application не доказывает Clean Architecture, если Domain напрямую выполняет SQL или читает текущий HTTP Request.
 
 [Пример границы на Go](../../go/patterns.md) · [SOLID](oop-solid.md) · [DDD](ddd.md)
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](ddd.md)**<br>DDD — Domain-Driven Design | [Архитектура](../../TOPICS.md#архитектура) | **[Далее →](monolith-microservices.md)**<br>Монолит, микросервисы и распределённые системы |
+
+<!-- section-nav:end -->

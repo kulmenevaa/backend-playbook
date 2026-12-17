@@ -141,3 +141,13 @@ If-Match: "order-901-v3"
 OpenAPI описывает параметры, schemas, ответы и безопасность. Контрактные проверки нужны вместе с implementation tests: корректная документация сама по себе не гарантирует поведение сервера.
 
 Примеры: [REST endpoint на Laravel](../../php/rest-api.md), [HTTP на Go](../../go/http.md), [gRPC](grpc.md).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| — | [API](../../TOPICS.md#api) | **[Далее →](grpc.md)**<br>gRPC и Protocol Buffers |
+
+<!-- section-nav:end -->

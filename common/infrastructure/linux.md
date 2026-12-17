@@ -67,3 +67,13 @@ journalctl -u backend.service --since "15 minutes ago" --no-pager
 Свободные ресурсы host не отменяют CPU quota, throttling и memory limit конкретной cgroup. Descriptor/PID limits и ожидание сетевого dependency также замедляют приложение при низкой общей загрузке. Состояние и метрики сохраняются до restart, чтобы причина оставалась проверяемой.
 
 **Типичная ошибка:** начинать с restart, не сохранив метрики, время инцидента и состояние процесса.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| — | [Инфраструктура и выпуск](../../TOPICS.md#инфраструктура-и-выпуск) | **[Далее →](docker.md)**<br>Docker |
+
+<!-- section-nav:end -->

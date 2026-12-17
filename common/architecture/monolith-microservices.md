@@ -95,3 +95,13 @@ Sales фиксирует заказ и outbox, Warehouse защищает соб
 Если сервисы требуют совместного deploy, синхронно вызывают друг друга цепочкой и меняют общие таблицы, сеть добавляет отказы без полной независимости. Перед выделением оцениваются граница данных, команда, нагрузка и стоимость эксплуатации.
 
 [DDD](ddd.md) · [Clean Architecture](clean-architecture.md) · [Saga](saga.md) · [CAP](distributed-systems.md)
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](clean-architecture.md)**<br>Clean Architecture | [Архитектура](../../TOPICS.md#архитектура) | **[Далее →](distributed-systems.md)**<br>CAP и согласованность распределённых систем |
+
+<!-- section-nav:end -->

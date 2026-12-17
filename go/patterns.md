@@ -136,3 +136,13 @@ func (u GetOrder) Handle(ctx context.Context, id int64) (Order, error) {
 [HTTP](../common/GLOSSARY.md#term-http) [middleware](../common/GLOSSARY.md#term-middleware) принимает next handler, выполняет свою часть и передаёт управление дальше. Порядок задаёт, какие действия выполняются до и после следующего слоя.
 
 [Admission middleware](highload.md) отклоняет запрос до следующего слоя при заполнении capacity. Authentication middleware должно выполняться на выбранной границе доступа, независимо от бизнес-handler.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](domain.md)**<br>DDD-модель заказа на Go | [Go](README.md) | **[Далее →](testing.md)**<br>Тестирование Go |
+
+<!-- section-nav:end -->

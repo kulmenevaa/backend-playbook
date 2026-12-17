@@ -100,3 +100,13 @@ final readonly class PayOrder
 Проверки сценария охватывают владельца, повторный вызов, ошибку вставки outbox и конкурентную смену статуса. [Rollback](../common/GLOSSARY.md#term-rollback) откатывает локальную запись и outbox, но не может отменить ранее выполненное внешнее списание.
 
 **Типичная ошибка:** считать, что rollback SQL отменит внешнее списание денег.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](eloquent.md)**<br>Eloquent и доступ к данным | [PHP и Laravel](README.md) | **[Далее →](rest-api.md)**<br>REST endpoint на Laravel |
+
+<!-- section-nav:end -->

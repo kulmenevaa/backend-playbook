@@ -131,3 +131,13 @@ func (s *Stack[T]) Pop() (T, bool) {
 Обобщённый [репозиторий](../common/GLOSSARY.md#term-repository) для всех сущностей может скрыть нужные бизнес-операции и сложный SQL. Устранение повторяющегося синтаксиса не должно уничтожать предметный смысл.
 
 Официальные определения: [Go specification: type parameters](https://go.dev/ref/spec#Type_parameter_declarations).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](interfaces.md)**<br>Интерфейсы в Go | [Go](README.md) | **[Далее →](runtime.md)**<br>Выполнение Go: память и планировщик |
+
+<!-- section-nav:end -->

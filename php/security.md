@@ -42,3 +42,13 @@ $query->orderByDesc($column)->orderByDesc('id');
 ~~~
 
 Значения фильтров передаются параметрами query builder. Не передавай клиентскую строку в orderByRaw.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](rest-api.md)**<br>REST endpoint на Laravel | [PHP и Laravel](README.md) | **[Далее →](testing.md)**<br>Тестирование Laravel |
+
+<!-- section-nav:end -->

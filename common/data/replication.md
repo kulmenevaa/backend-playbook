@@ -94,3 +94,13 @@ Partitioning делит таблицу внутри выбранной орга�
 Для большой системы эти механизмы могут сочетаться: каждый [shard](../GLOSSARY.md#term-shard) имеет собственные replicas. Тогда добавляются маршрутизация, перекос ключей и сложность межшардовых запросов.
 
 Смежные темы: [Highload](../architecture/highload.md), [модель данных и разделение](modeling.md), [транзакции](transactions.md).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](vacuum.md)**<br>VACUUM и autovacuum PostgreSQL | [Базы данных](../../TOPICS.md#базы-данных) | **[Далее →](postgresql.md)**<br>PostgreSQL |
+
+<!-- section-nav:end -->

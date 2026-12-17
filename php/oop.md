@@ -242,3 +242,13 @@ printHeading(new \App\Oop\SalesReport());
 Композиция подходит для независимо заменяемого поведения. Наследование полезно при устойчивом отношении подстановки, но связывает потомков с контрактом и частью реализации родителя.
 
 [Абстрактные классы](abstract-classes.md) · [Traits](traits.md) · [Copy-on-write и clone](copy-on-write.md)
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](fundamentals.md)**<br>PHP: язык, типы и функции | [PHP и Laravel](README.md) | **[Далее →](interfaces.md)**<br>Интерфейсы, enum и модификаторы PHP |
+
+<!-- section-nav:end -->

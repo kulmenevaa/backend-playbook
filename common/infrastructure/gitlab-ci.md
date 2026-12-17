@@ -37,3 +37,13 @@ Job — набор команд; runner исполняет его через в�
 Типичная цепочка: Composer install из lock, стиль и тесты на целевой БД, build image, совместимая миграция, rollout и [smoke test](../GLOSSARY.md#term-smoke-test). Queue [workers](../GLOSSARY.md#term-worker) перезапускаются управляемо после выпуска и завершают текущие jobs в пределах [timeout](../GLOSSARY.md#term-timeout). Старые и новые процессы используют совместимые схемы и [payload](../GLOSSARY.md#term-payload).
 
 **Типичная ошибка:** кешировать весь workspace и считать, что cache — гарантированный результат предыдущей job.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](git.md)**<br>Git | [Инфраструктура и выпуск](../../TOPICS.md#инфраструктура-и-выпуск) | Конец раздела |
+
+<!-- section-nav:end -->

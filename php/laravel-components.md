@@ -100,3 +100,13 @@ Laravel facade даёт статический [proxy](../common/GLOSSARY.md#ter
 Migration изменяет схему. Factory создаёт тестовые/учебные записи. Seeder наполняет данными по сценарию.
 
 Миграция большого production-набора требует оценки locks, [backfill](../common/GLOSSARY.md#term-backfill) и совместимости старых процессов. Быстрый локальный запуск на пустой таблице не доказывает безопасный [rollout](../common/GLOSSARY.md#term-rollout).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](basics.md)**<br>Деньги и неизменяемые значения в PHP | [PHP и Laravel](README.md) | **[Далее →](eloquent.md)**<br>Eloquent и доступ к данным |
+
+<!-- section-nav:end -->

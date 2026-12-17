@@ -38,3 +38,13 @@ final class ShowOrderTest extends TestCase
 ~~~
 
 Запуск из корня Laravel-приложения: `php artisan test --filter=ShowOrderTest`. Если приложение находится в `src/`, сначала `cd src`. Для текущего репозитория документации Laravel не установлен. [API](../common/GLOSSARY.md#term-api) [assertions](../common/GLOSSARY.md#term-assertion): [HTTP tests](https://laravel.com/docs/12.x/http-tests).
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](security.md)**<br>Авторизация и безопасные запросы в Laravel | [PHP и Laravel](README.md) | **[Далее →](sentry.md)**<br>Sentry для PHP и Laravel |
+
+<!-- section-nav:end -->

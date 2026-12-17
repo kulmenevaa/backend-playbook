@@ -42,3 +42,13 @@ docker inspect --format '{{json .State}}' backend-api
 Multi-stage отделяет compiler от runtime. Non-root пользователь уменьшает привилегии процесса, exec form сохраняет доставку сигналов. Копирование [файлов фиксации версий зависимостей](../GLOSSARY.md#term-dependency-lock-file) до исходников позволяет переиспользовать слой зависимостей. Секреты исключаются из build context и не копируются в финальный образ.
 
 **Типичная ошибка:** считать HEALTHCHECK механизмом автоматического рестарта Docker-контейнера при любом unhealthy.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](linux.md)**<br>Linux | [Инфраструктура и выпуск](../../TOPICS.md#инфраструктура-и-выпуск) | **[Далее →](kubernetes.md)**<br>Kubernetes |
+
+<!-- section-nav:end -->

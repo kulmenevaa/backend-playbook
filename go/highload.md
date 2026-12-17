@@ -54,3 +54,13 @@ Default предотвращает неограниченную очередь �
 503 и [Retry](../common/GLOSSARY.md#term-retry)-After описывают перегрузку в этом примере. Клиент всё равно учитывает общий [deadline](../common/GLOSSARY.md#term-timeout), [jitter](../common/GLOSSARY.md#term-jitter) и [идемпотентность](../common/GLOSSARY.md#term-idempotency) операции.
 
 Безусловный немедленный retry всех клиентов усилит отказ.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](basics.md)**<br>Go / Golang | [Go](README.md) | **[Далее →](database.md)**<br>База данных и connection pool в Go |
+
+<!-- section-nav:end -->

@@ -184,3 +184,13 @@ Trait, который скрыто получает сервис из [конт�
 [Framework](../common/GLOSSARY.md#term-framework) traits могут добавлять [lifecycle](../common/GLOSSARY.md#term-lifecycle) hooks, методы и состояние модели. Подключение trait иногда влияет на запросы и поведение persistence, поэтому требуется понимать его контракт.
 
 Custom trait не является автоматически подходящей границей для всех бизнес-правил. Права доступа и критические эффекты не должны зависеть от случайного использования нужного trait в одном из путей записи.
+
+<!-- section-nav:start -->
+
+---
+
+| Назад | Раздел | Далее |
+| :--- | :---: | ---: |
+| **[← Назад](abstract-classes.md)**<br>Абстрактный класс в PHP | [PHP и Laravel](README.md) | **[Далее →](copy-on-write.md)**<br>Copy-on-write, ссылки и clone в PHP |
+
+<!-- section-nav:end -->

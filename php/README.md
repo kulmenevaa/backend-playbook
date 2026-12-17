@@ -16,7 +16,7 @@
 | [Абстрактные классы](abstract-classes.md) | Отличия от concrete class/interface, обязательные шаги и Template Method |
 | [Traits](traits.md) | Переиспользование, abstract requirements, конфликты, insteadof и as |
 | [Copy-on-write](copy-on-write.md) | Копирование массивов/строк, references, объекты, clone и foreach |
-| [Выполнение и память](runtime.md) | Opcodes, OPcache, FPM, CLI, workers и lifecycle |
+| [Движок, выполнение и память](runtime.md) | Zend Engine, компиляция, промежуточные инструкции, OPcache, JIT, FPM и память |
 | [Деньги и значения](basics.md) | Неизменяемая сумма, валюта и проверка переполнения |
 
 ## Laravel

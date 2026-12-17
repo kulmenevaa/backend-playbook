@@ -12,6 +12,7 @@
 | Go, типы, функции и интерфейсы | [Go](go/fundamentals.md), [interfaces](go/interfaces.md) |
 | ООП, инкапсуляция, полиморфизм и наследование | [PHP](php/oop.md), [Go и embedding](go/oop.md) |
 | Абстрактный класс, trait, copy-on-write | [Abstract class](php/abstract-classes.md), [traits](php/traits.md), [COW и clone](php/copy-on-write.md) |
+| Движок PHP, компиляция, OPcache и JIT | [Zend Engine и выполнение PHP](php/runtime.md#zend-engine) |
 | Array, slice, length, capacity | [Массивы и slice](go/arrays-slices.md) |
 | Generics, comparable и ~ | [Generics](go/generics.md) |
 | Goroutine, channels, select, sync.Map | [Goroutine](go/goroutines.md), [синхронизация](go/concurrency.md) |
@@ -53,7 +54,7 @@
 - [Абстрактный класс в PHP](php/abstract-classes.md) — Отличие от обычного класса; Abstract method; Общий алгоритм с обязательным шагом; Роль final; Конструктор.
 - [Trait в PHP](php/traits.md) — Отличие от интерфейса и наследования; Trait с явным требованием; Доступ к this; Конфликты имён; Приоритет методов.
 - [Copy-on-write, ссылки и clone в PHP](php/copy-on-write.md) — Массив по значению; Вложенные массивы; Строки; Передача массива в функцию; Reference через &.
-- [Выполнение PHP и память](php/runtime.md) — Среда выполнения; PHP-FPM; Командная строка и обработчики очередей; Долгоживущий HTTP-сервер; Память и GC.
+- [Выполнение PHP и память](php/runtime.md) — Zend Engine; Компиляция и интерпретация; Этапы выполнения; OPcache; JIT; Память и обработчики запросов.
 - [Деньги и неизменяемые значения в PHP](php/basics.md) — Модель Money; минимальные денежные единицы; валюта; переполнение.
 - [Компоненты Laravel](php/laravel-components.md) — Router; Middleware; Request и FormRequest; Controller; Service Container.
 - [Eloquent и доступ к данным](php/eloquent.md) — Model; Mass assignment; Casts и DTO; Relations; N+1.

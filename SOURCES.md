@@ -11,6 +11,11 @@
 | Источник | Для чего |
 |---|---|
 | [PHP properties](https://www.php.net/manual/en/language.oop5.properties.php) | Ограничения readonly и typed properties |
+| [PHP RFC: AST](https://wiki.php.net/rfc/abstract_syntax_tree) | Синтаксическое дерево как этап компиляции, введённый в PHP 7 |
+| [PHP OPcache](https://www.php.net/manual/en/book.opcache.php) | Хранение скомпилированного промежуточного кода |
+| [PHP OPcache configuration](https://www.php.net/manual/en/opcache.configuration.php) | JIT, кеш CLI, проверка изменений файлов и вывод инструкций |
+| [PHP RFC: JIT](https://wiki.php.net/rfc/jit) | Принятый механизм компиляции в машинный код, введённый в PHP 8.0 |
+| [PHP command-line options](https://www.php.net/manual/en/features.commandline.options.php) | Запуск программы, версия движка и проверка синтаксиса через php -l |
 | [Laravel 12 queues](https://laravel.com/docs/12.x/queues) | Attempts, timeout, retry_after, dispatch after commit |
 | [Laravel 12 relationships](https://laravel.com/docs/12.x/eloquent-relationships) | Eager loading и отношения |
 | [Laravel 12 HTTP tests](https://laravel.com/docs/12.x/http-tests) | Assertions и feature testing |
